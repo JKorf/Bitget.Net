@@ -14,7 +14,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get margin symbols
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/margin/common/support-currencies" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-margin-common/classic-margin-common#get-support-currencies" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/margin/currencies
         /// </para>
@@ -26,7 +26,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get interest rate
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/margin/common/interest-rate-record" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-margin-common/classic-margin-common#get-the-leverage-interest-rate" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/margin/interest-rate-record
         /// </para>
@@ -39,7 +39,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get cross margin borrow history
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/margin/cross/record/Get-Cross-Loan-Records" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-margin-cross-record/classic-margin-cross-record#get-cross-borrow-history" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/margin/crossed/borrow-history
         /// </para>
@@ -63,7 +63,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get cross margin repay history
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/margin/cross/record/Get-Cross-Repay-History" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-margin-cross-record/classic-margin-cross-record#get-cross-repay-history" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/margin/crossed/repay-history
         /// </para>
@@ -87,7 +87,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get cross margin interest history
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/margin/cross/record/Get-Cross-Interest-Records" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-margin-cross-record/classic-margin-cross-record#get-cross-interest-history" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/margin/crossed/interest-history
         /// </para>
@@ -109,7 +109,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get cross margin liquidation history
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/margin/cross/record/Get-Cross-Liquidation-Records" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-margin-cross-record/classic-margin-cross-record#get-cross-liquidation-history" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/margin/crossed/liquidation-history
         /// </para>
@@ -130,7 +130,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get cross margin financial history
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/margin/cross/record/Get-Cross-Finance-Flow-History" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-margin-cross-record/classic-margin-cross-record#get-cross-financial-history" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/margin/crossed/financial-records
         /// </para>
@@ -155,7 +155,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get cross margin balances
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/margin/cross/account/Get-Cross-Assets" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-margin-cross-account/classic-margin-cross-account#get-cross-account-assets" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/margin/crossed/account/assets
         /// </para>
@@ -168,7 +168,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Cross margin borrow
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/margin/cross/account/Cross-Borrow" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-margin-cross-account/classic-margin-cross-account#cross-borrow" /><br />
         /// Endpoint:<br />
         /// POST /api/v2/margin/crossed/account/borrow
         /// </para>
@@ -183,7 +183,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Cross margin repay
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/margin/cross/account/Cross-Repay" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-margin-cross-account/classic-margin-cross-account#cross-repay" /><br />
         /// Endpoint:<br />
         /// POST /api/v2/margin/crossed/account/repay
         /// </para>
@@ -197,7 +197,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get cross margin risk rate
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/margin/cross/account/Get-Cross-Risk-Rate" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-margin-cross-account/classic-margin-cross-account#get-cross-risk-rate" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/margin/crossed/account/risk-rate
         /// </para>
@@ -209,7 +209,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get cross margin max borrowable amount
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/margin/cross/account/Cross-Max-Borrowable-Amount" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-margin-cross-account/classic-margin-cross-account#get-cross-max-borrowable" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/margin/crossed/account/max-borrowable-amount
         /// </para>
@@ -222,7 +222,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get cross margin max transferable amount
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/margin/cross/account/Get-Cross-Max-Transfer-Out-Amount" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-margin-cross-account/classic-margin-cross-account#get-cross-max-transferable" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/margin/crossed/account/max-transfer-out-amount
         /// </para>
@@ -235,7 +235,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get cross margin interest rates and borrow limits
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/margin/cross/account/Get-Cross-Margin-Interest-Rate-And-Borrowable" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-margin-cross-account/classic-margin-cross-account#get-cross-interest-rate-and-max-borrowable" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/margin/crossed/interest-rate-and-limit
         /// </para>
@@ -248,7 +248,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get cross margin tier configuration
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/margin/cross/account/Cross-Tier-Data" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-margin-cross-account/classic-margin-cross-account#get-cross-tier-configuration" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/margin/crossed/tier-data
         /// </para>
@@ -261,7 +261,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Cross margin flash repay
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/margin/cross/account/Cross-Flash-Repay" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-margin-cross-account/classic-margin-cross-account#cross-flash-repay" /><br />
         /// Endpoint:<br />
         /// POST /api/v2/margin/crossed/account/flash-repay
         /// </para>
@@ -274,7 +274,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get flash repayment statuses
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/margin/cross/account/Query-Cross-Flash-Repay-Status" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-margin-cross-account/classic-margin-cross-account#get-cross-flash-repay-result" /><br />
         /// Endpoint:<br />
         /// POST /api/v2/margin/crossed/account/query-flash-repay-status
         /// </para>
@@ -287,7 +287,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Place a new cross margin order
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/margin/cross/trade/Cross-Place-Order" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-margin-cross-trade/classic-margin-cross-trade#cross-place-order" /><br />
         /// Endpoint:<br />
         /// POST /api/v2/margin/crossed/place-order
         /// </para>
@@ -331,7 +331,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Cancel cross margin order
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/margin/cross/trade/Cross-Cancel-Order" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-margin-cross-trade/classic-margin-cross-trade#cross-cancel-order" /><br />
         /// Endpoint:<br />
         /// POST /api/v2/margin/crossed/cancel-order
         /// </para>
@@ -346,7 +346,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Cancel multiple orders in a single call
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/margin/cross/trade/Cross-Batch-Cancel-Order" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-margin-cross-trade/classic-margin-cross-trade#cross-batch-cancel-orders" /><br />
         /// Endpoint:<br />
         /// POST /api/v2/margin/crossed/batch-cancel-order
         /// </para>
@@ -363,7 +363,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get cross margin open orders
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/margin/cross/trade/Get-Cross-Open-Orders" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-margin-cross-trade/classic-margin-cross-trade#get-cross-current-orders" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/margin/crossed/open-orders
         /// </para>
@@ -382,7 +382,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get closed cross margin orders
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/margin/cross/trade/Get-Cross-Order-History" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-margin-cross-trade/classic-margin-cross-trade#get-cross-history-orders" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/margin/crossed/history-orders
         /// </para>
@@ -402,7 +402,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get cross margin user trades
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/margin/cross/trade/Get-Cross-Order-Fills" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-margin-cross-trade/classic-margin-cross-trade#get-cross-order-fills" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/margin/crossed/fills
         /// </para>
@@ -420,7 +420,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get cross margin liquidation history
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/margin/cross/trade/Get-Cross-Liquidation-Orders" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-margin-cross-trade/classic-margin-cross-trade#get-cross-liquidation-orders" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/margin/crossed/liquidation-order
         /// </para>
@@ -441,7 +441,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get Isolated margin borrow history
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/margin/isolated/record/Get-Isolated-Loan-Records" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-margin-isolated-record/classic-margin-isolated-record#get-isolated-borrow-history" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/margin/isolated/borrow-history
         /// </para>
@@ -468,7 +468,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get Isolated margin repay history
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/margin/isolated/record/Get-Isolated-Repay-History" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-margin-isolated-record/classic-margin-isolated-record#get-isolated-repayment-history" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/margin/isolated/repay-history
         /// </para>
@@ -495,7 +495,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get Isolated margin interest history
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/margin/isolated/record/Get-Isolated-Interest-Records" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-margin-isolated-record/classic-margin-isolated-record#get-isolated-interest-history" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/margin/isolated/interest-history
         /// </para>
@@ -520,7 +520,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get Isolated margin liquidation history
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/margin/isolated/record/Get-Isolated-Liquidation-Records" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-margin-isolated-record/classic-margin-isolated-record#get-isolated-liquidation-history" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/margin/isolated/liquidation-history
         /// </para>
@@ -543,7 +543,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get Isolated margin financial history
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/margin/isolated/record/Get-Isolated-Finance-History" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-margin-isolated-record/classic-margin-isolated-record#get-isolated-financial-history" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/margin/isolated/financial-records
         /// </para>
@@ -570,7 +570,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get Isolated margin balances
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/margin/isolated/account/Get-Isolated-Assets" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-margin-isolated-account/classic-margin-isolated-account#get-isolated-account-asset" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/margin/isolated/account/assets
         /// </para>
@@ -583,7 +583,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Isolated margin borrow
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/margin/isolated/account/Isolated-Borrow" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-margin-isolated-account/classic-margin-isolated-account#isolated-borrow" /><br />
         /// Endpoint:<br />
         /// POST /api/v2/margin/isolated/account/borrow
         /// </para>
@@ -599,7 +599,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Isolated margin repay
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/margin/isolated/account/Isolated-Repay" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-margin-isolated-account/classic-margin-isolated-account#isolated-repay" /><br />
         /// Endpoint:<br />
         /// POST /api/v2/margin/isolated/account/repay
         /// </para>
@@ -613,7 +613,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get Isolated margin risk rate
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/margin/isolated/account/Isolated-Risk-Rate" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-margin-isolated-account/classic-margin-isolated-account#get-isolated-risk-rate" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/margin/isolated/account/risk-rate
         /// </para>
@@ -625,7 +625,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get isolated margin interest rates and limits
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/margin/isolated/account/Isolated-Margin-Interest-Rate-And-Max-Borrowable-Amount" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-margin-isolated-account/classic-margin-isolated-account#get-isolated-interest-rate-and-max-borrowable" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/margin/isolated/interest-rate-and-limit
         /// </para>
@@ -638,7 +638,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get isolated margin tier configuration
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/margin/isolated/account/Isolated-Tier-Data" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-margin-isolated-account/classic-margin-isolated-account#get-isolated-tier-configuration" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/margin/isolated/tier-data
         /// </para>
@@ -651,7 +651,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get isolated margin max borrowable
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/margin/isolated/account/Isolated-Max-Borrowable-Amount" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-margin-isolated-account/classic-margin-isolated-account#get-isolated-max-borrowable" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/margin/isolated/account/max-borrowable-amount
         /// </para>
@@ -664,7 +664,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get isolated margin max transferable
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/margin/isolated/account/Get-Isolated-Max-Transfer-Out-Amount" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-margin-isolated-account/classic-margin-isolated-account#get-isolated-max-transferable" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/margin/isolated/account/max-transfer-out-amount
         /// </para>
@@ -677,7 +677,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Isolated margin flash repay
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/margin/isolated/account/Isolated-Flash-Repay" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-margin-isolated-account/classic-margin-isolated-account#isolated-flash-repay" /><br />
         /// Endpoint:<br />
         /// POST /api/v2/margin/isolated/account/flash-repay
         /// </para>
@@ -690,7 +690,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get flash repayment statuses
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/margin/isolated/account/Query-Isolated-Flash-Repay-Status" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-margin-isolated-account/classic-margin-isolated-account#query-isolated-flash-repayment-result" /><br />
         /// Endpoint:<br />
         /// POST /api/v2/margin/isolated/account/query-flash-repay-status
         /// </para>
@@ -703,7 +703,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Place a new isolated margin order
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/margin/cross/trade/Cross-Place-Order" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-margin-isolated-trade/classic-margin-isolated-trade#isolated-place-order" /><br />
         /// Endpoint:<br />
         /// POST /api/v2/margin/isolated/place-order
         /// </para>
@@ -747,7 +747,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Cancel isolated margin order
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/margin/isolated/trade/Isolated-Cancel-Order" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-margin-isolated-trade/classic-margin-isolated-trade#isolated-cancel-order" /><br />
         /// Endpoint:<br />
         /// POST /api/v2/margin/isolated/cancel-order
         /// </para>
@@ -762,7 +762,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Cancel multiple isolated orders in a single call
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/margin/isolated/trade/Isolated-Batch-Cancel-Orders" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-margin-isolated-trade/classic-margin-isolated-trade#cancel-isolated-orders-in-batch" /><br />
         /// Endpoint:<br />
         /// POST /api/v2/margin/isolated/batch-cancel-order
         /// </para>
@@ -779,7 +779,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get isolated margin open orders
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/margin/isolated/trade/Isolated-Open-Orders" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-margin-isolated-trade/classic-margin-isolated-trade#get-isolated-current-orders" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/margin/isolated/open-orders
         /// </para>
@@ -798,7 +798,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get closed isolated margin orders
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/margin/isolated/trade/Get-Isolated-Order-History" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-margin-isolated-trade/classic-margin-isolated-trade#get-isolated-orders-history" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/margin/isolated/history-orders
         /// </para>
@@ -818,7 +818,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get isolated margin user trades
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/margin/isolated/trade/Get-Isolated-Transaction-Details" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-margin-isolated-trade/classic-margin-isolated-trade#get-isolated-order-fills" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/margin/isolated/fills
         /// </para>
@@ -836,7 +836,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get isolated margin liquidation history
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/margin/isolated/trade/Get-Isolated-Liquidation-Orders" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-margin-isolated-trade/classic-margin-isolated-trade#get-isolated-liquidation-orders" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/margin/isolated/liquidation-order
         /// </para>

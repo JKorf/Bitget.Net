@@ -14,7 +14,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Get the server time
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/common/public/Get-Server-Time" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-common-public/classic-common#get-server-time" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/public/time
         /// </para>
@@ -27,7 +27,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Get list of contracts
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/market/Get-All-Symbols-Contracts" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-market/classic-contract-market#get-contract-config" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/mix/market/contracts
         /// </para>
@@ -42,7 +42,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Get list of VIP levels and fee rates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/market/Get-VIP-Fee-Rate" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-market/classic-contract-market#vip-fee-rate" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/mix/market/vip-fee-rate
         /// </para>
@@ -55,7 +55,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Get futures order book
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/market/Get-Merge-Depth" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-market/classic-contract-market#get-merge-market-depth" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/mix/market/merge-depth
         /// </para>
@@ -72,7 +72,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Get futures ticker
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/market/Get-Ticker" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-market/classic-contract-market#get-ticker" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/mix/market/ticker
         /// </para>
@@ -87,7 +87,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Get all futures tickers
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/market/Get-All-Symbol-Ticker" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-market/classic-contract-market#get-all-tickers" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/mix/market/tickers
         /// </para>
@@ -101,7 +101,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Get recent trades
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/market/Get-Recent-Fills" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-market/classic-contract-market#get-recent-transactions" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/mix/market/fills
         /// </para>
@@ -117,7 +117,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Get trades
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/market/Get-Fills-History" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-market/classic-contract-market#get-history-transactions" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/mix/market/fills-history
         /// </para>
@@ -136,7 +136,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Get kline/candlestick data
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/market/Get-Candle-Data" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-market/classic-contract-market#get-candlestick-data" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/mix/market/candles
         /// </para>
@@ -156,7 +156,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Get historical market price kline/candlestick data
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/market/Get-History-Candle-Data" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-market/classic-contract-market#get-historical-candlestick" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/mix/market/history-candles
         /// </para>
@@ -175,7 +175,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Get historical index price kline/candlestick data
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/market/Get-History-Index-Candle-Data" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-market/classic-contract-market#get-historical-index-price-candlestick" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/mix/market/history-index-candles
         /// </para>
@@ -194,7 +194,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Get historical mark price kline/candlestick data
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/market/Get-History-Mark-Candle-Data" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-market/classic-contract-market#get-historical-mark-price-candlestick" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/mix/market/history-mark-candles
         /// </para>
@@ -213,7 +213,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Get open interest
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/market/Get-Open-Interest" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-market/classic-contract-market#get-open-interest" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/mix/market/open-interest
         /// </para>
@@ -228,7 +228,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Get next funding time
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/market/Get-Symbol-Next-Funding-Time" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-market/classic-contract-market#get-next-funding-time" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/mix/market/funding-time
         /// </para>
@@ -243,7 +243,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Get prices
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/market/Get-Symbol-Price" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-market/classic-contract-market#get-mark-index-market-prices" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/mix/market/symbol-price
         /// </para>
@@ -258,7 +258,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Get historical funding rate
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/market/Get-History-Funding-Rate" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-market/classic-contract-market#get-historical-funding-rates" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/mix/market/history-fund-rate
         /// </para>
@@ -275,7 +275,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Get current funding rate for a symbol
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/market/Get-Current-Funding-Rate" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-market/classic-contract-market#get-current-funding-rate" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/mix/market/current-fund-rate
         /// </para>
@@ -290,7 +290,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Get current funding rate for all symbols
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/market/Get-Current-Funding-Rate" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-market/classic-contract-market#get-current-funding-rate" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/mix/market/current-fund-rate
         /// </para>
@@ -304,7 +304,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Get position tiers
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/position/Get-Query-Position-Lever" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-position/classic-contract-position#get-position-tier" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/mix/market/query-position-lever
         /// </para>
@@ -319,7 +319,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Get contracts notional position value limits
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/market/Get-Contracts-Oi" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-market/classic-contract-market#get-contract-oi-limit" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/mix/market/oi-limit
         /// </para>

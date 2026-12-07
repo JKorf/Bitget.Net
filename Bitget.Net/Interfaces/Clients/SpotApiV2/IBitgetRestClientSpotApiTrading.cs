@@ -13,7 +13,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Place a new order
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/trade/Place-Order" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-spot-trade/classic-spot-trade#place-order" /><br />
         /// Endpoint:<br />
         /// POST /api/v2/spot/trade/place-order
         /// </para>
@@ -55,7 +55,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Place multiple orders in a single call
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/trade/Batch-Place-Orders" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-spot-trade/classic-spot-trade#batch-place-orders" /><br />
         /// Endpoint:<br />
         /// POST /api/v2/spot/trade/batch-orders
         /// </para>
@@ -73,7 +73,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Cancel an existing order and replace it with a new order
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/trade/Cancel-Replace-Order" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-spot-trade/classic-spot-trade#cancel-an-existing-order-and-send-a-new-order" /><br />
         /// Endpoint:<br />
         /// POST /api/v2/spot/trade/cancel-replace-order
         /// </para>
@@ -107,7 +107,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Cancel and replace multiple orders. Make sure to check the response model to see if each order was successfully replaced
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/trade/Batch-Cancel-Replace-Order" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-spot-trade/classic-spot-trade#batch-cancel-existing-order-and-send-new-orders" /><br />
         /// Endpoint:<br />
         /// POST /api/v2/spot/trade/batch-cancel-replace-order
         /// </para>
@@ -123,7 +123,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Cancel an order
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/trade/Place-Order" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-spot-trade/classic-spot-trade#cancel-order" /><br />
         /// Endpoint:<br />
         /// POST /api/v2/spot/trade/cancel-order
         /// </para>
@@ -145,7 +145,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Cancel multiple orders in a single call
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/trade/Batch-Cancel-Orders" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-spot-trade/classic-spot-trade#batch-cancel-orders" /><br />
         /// Endpoint:<br />
         /// POST /api/v2/spot/trade/batch-cancel-order
         /// </para>
@@ -163,7 +163,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Cancel all orders on a symbol
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/trade/Cancel-Symbol-Orders" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-spot-trade/classic-spot-trade#cancel-order-by-symbol" /><br />
         /// Endpoint:<br />
         /// POST /api/v2/spot/trade/cancel-symbol-order
         /// </para>
@@ -179,7 +179,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get order info
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/trade/Get-Order-Info" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-spot-trade/classic-spot-trade#get-order-info" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/spot/trade/orderInfo
         /// </para>
@@ -197,7 +197,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get current open orders
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/trade/Get-Unfilled-Orders" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-spot-trade/classic-spot-trade#get-current-orders" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/spot/trade/unfilled-orders
         /// </para>
@@ -225,7 +225,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get closed orders
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/trade/Get-History-Orders" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-spot-trade/classic-spot-trade#get-history-orders" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/spot/trade/history-orders
         /// </para>
@@ -253,7 +253,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get user trade history
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/trade/Get-Fills" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-spot-trade/classic-spot-trade#get-fills" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/spot/trade/fills
         /// </para>
@@ -279,7 +279,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Place a trigger order
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/plan/Place-Plan-Order" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-spot-plan/classic-spot-plan#place-plan-order" /><br />
         /// Endpoint:<br />
         /// POST /api/v2/spot/trade/place-plan-order
         /// </para>
@@ -313,7 +313,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Edit a trigger order
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/plan/Modify-Plan-Order" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-spot-plan/classic-spot-plan#modify-plan-order" /><br />
         /// Endpoint:<br />
         /// POST /api/v2/spot/trade/modify-plan-order
         /// </para>
@@ -339,7 +339,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Cancel a trigger order
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/plan/Cancel-Plan-Order" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-spot-plan/classic-spot-plan#cancel-plan-order" /><br />
         /// Endpoint:<br />
         /// POST /api/v2/spot/trade/cancel-plan-order
         /// </para>
@@ -357,7 +357,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Cancel all trigger orders
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/plan/Batch-Cancel-Plan-Order" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-spot-plan/classic-spot-plan#cancel-plan-orders-in-batch" /><br />
         /// Endpoint:<br />
         /// POST /api/v2/spot/trade/batch-cancel-plan-order
         /// </para>
@@ -373,7 +373,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get list of currently open trigger orders
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/plan/Get-Current-Plan-Order" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-spot-plan/classic-spot-plan#get-current-plan-orders" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/spot/trade/current-plan-order
         /// </para>
@@ -397,7 +397,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get trigger order sub orders
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/plan/Get-Plan-Sub-Order" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-spot-plan/classic-spot-plan#get-plan-sub-order" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/spot/trade/plan-sub-order
         /// </para>
@@ -413,7 +413,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get closed trigger orders
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/plan/Get-History-Plan-Order" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-spot-plan/classic-spot-plan#get-history-plan-orders" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/spot/trade/history-plan-order
         /// </para>

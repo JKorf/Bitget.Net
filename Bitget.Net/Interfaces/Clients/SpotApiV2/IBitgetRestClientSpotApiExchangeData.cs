@@ -66,7 +66,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get list of supported symbols and their trading rules
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/market/Get-Symbols" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-spot-market/classic-spot-market#get-symbol-info" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/spot/public/symbols
         /// </para>
@@ -80,7 +80,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get list of VIP levels and fee rates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/market/Get-VIP-Fee-Rate" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-spot-market/classic-spot-market#get-vip-fee-rate" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/spot/market/vip-fee-rate
         /// </para>
@@ -93,7 +93,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get tickers
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/market/Get-Tickers" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-spot-market/classic-spot-market#get-ticker-information" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/spot/market/tickers
         /// </para>
@@ -107,7 +107,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get order book
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/market/Get-Orderbook" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-spot-market/classic-spot-market#get-orderbook-depth" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/spot/market/orderbook
         /// </para>
@@ -123,7 +123,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get kline/candlestick data
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/market/Get-Candle-Data" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-spot-market/classic-spot-market#get-candlestick-data" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/spot/market/candles
         /// </para>
@@ -141,7 +141,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get historical kline data
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/market/Get-History-Candle-Data" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-spot-market/classic-spot-market#get-history-candlestick-data" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/spot/market/history-candles
         /// </para>
@@ -158,7 +158,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get the most recent trades on the symbol
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/market/Get-Recent-Trades" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-spot-market/classic-spot-market#get-recent-trades" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/spot/market/fills
         /// </para>
@@ -173,7 +173,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get trades
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/market/Get-Market-Trades" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-spot-market/classic-spot-market#get-market-trades" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/spot/market/fills-history
         /// </para>

@@ -26,7 +26,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Subscribe to ticker updates for a symbol
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/websocket/public/Tickers-Channel" /><br />
+        /// <a href="https://www.bitget.com/docs/classic/websocket/spot/public/Tickers-Channel" /><br />
         /// Endpoint:<br />
         /// WSS /v2/ws/public (channel: ticker)
         /// </para>
@@ -41,7 +41,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Subscribe to ticker updates for multiple symbols
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/websocket/public/Tickers-Channel" /><br />
+        /// <a href="https://www.bitget.com/docs/classic/websocket/spot/public/Tickers-Channel" /><br />
         /// Endpoint:<br />
         /// WSS /v2/ws/public (channel: ticker)
         /// </para>
@@ -56,7 +56,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Subscribe to trade updates for a symbol
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/websocket/public/Trades-Channel" /><br />
+        /// <a href="https://www.bitget.com/docs/classic/websocket/spot/public/Trades-Channel" /><br />
         /// Endpoint:<br />
         /// WSS /v2/ws/public (channel: trade)
         /// </para>
@@ -71,7 +71,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Subscribe to trade updates for multiple symbols
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/websocket/public/Trades-Channel" /><br />
+        /// <a href="https://www.bitget.com/docs/classic/websocket/spot/public/Trades-Channel" /><br />
         /// Endpoint:<br />
         /// WSS /v2/ws/public (channel: trade)
         /// </para>
@@ -86,7 +86,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Subscribe to kline/candlestick updates for a symbol
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/websocket/public/Candlesticks-Channel" /><br />
+        /// <a href="https://www.bitget.com/docs/classic/websocket/spot/public/Candlesticks-Channel" /><br />
         /// Endpoint:<br />
         /// WSS /v2/ws/public (channel: candle{interval})
         /// </para>
@@ -102,7 +102,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Subscribe to kline/candlestick updates for multiple symbols
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/websocket/public/Candlesticks-Channel" /><br />
+        /// <a href="https://www.bitget.com/docs/classic/websocket/spot/public/Candlesticks-Channel" /><br />
         /// Endpoint:<br />
         /// WSS /v2/ws/public (channel: candle{interval})
         /// </para>
@@ -118,7 +118,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Subscribe to order book updates for a symbol
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/websocket/public/Depth-Channel" /><br />
+        /// <a href="https://www.bitget.com/docs/classic/websocket/spot/public/Depth-Channel" /><br />
         /// Endpoint:<br />
         /// WSS /v2/ws/public (channel: books{depth})
         /// </para>
@@ -134,7 +134,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Subscribe to order book updates for multiple symbols
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/websocket/public/Depth-Channel" /><br />
+        /// <a href="https://www.bitget.com/docs/classic/websocket/spot/public/Depth-Channel" /><br />
         /// Endpoint:<br />
         /// WSS /v2/ws/public (channel: books{depth})
         /// </para>
@@ -150,7 +150,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Subscribe to margin index price updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/margin/cross/websocket/public/Margin-Index-Price" /><br />
+        /// <a href="https://www.bitget.com/docs/classic/websocket/margin/cross/public/Margin-Index-Price" /><br />
         /// Endpoint:<br />
         /// WSS /v2/ws/public (channel: index-price)
         /// </para>
@@ -164,7 +164,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Subscribe to user order updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/websocket/private/Order-Channel" /><br />
+        /// <a href="https://www.bitget.com/docs/classic/websocket/spot/private/Order-Channel" /><br />
         /// Endpoint:<br />
         /// WSS /v2/ws/private (channel: orders)
         /// </para>
@@ -178,7 +178,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Subscribe to user trade updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/websocket/private/Fill-Channel" /><br />
+        /// <a href="https://www.bitget.com/docs/classic/websocket/spot/private/Fill-Channel" /><br />
         /// Endpoint:<br />
         /// WSS /v2/ws/private (channel: fill)
         /// </para>
@@ -192,7 +192,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Subscribe to user trigger order updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/websocket/private/Plan-Order-Channel" /><br />
+        /// <a href="https://www.bitget.com/docs/classic/websocket/spot/private/Plan-Order-Channel" /><br />
         /// Endpoint:<br />
         /// WSS /v2/ws/private (channel: orders-algo)
         /// </para>
@@ -206,7 +206,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Subscribe to user balance updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/websocket/private/Account-Channel" /><br />
+        /// <a href="https://www.bitget.com/docs/classic/websocket/spot/private/Account-Channel" /><br />
         /// Endpoint:<br />
         /// WSS /v2/ws/private (channel: account)
         /// </para>

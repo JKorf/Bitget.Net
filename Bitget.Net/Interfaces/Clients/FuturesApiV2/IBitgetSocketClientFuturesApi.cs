@@ -26,7 +26,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Subscribe to ticker updates for a symbol
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/websocket/public/Tickers-Channel" /><br />
+        /// <a href="https://www.bitget.com/docs/classic/websocket/contract/public/Tickers-Channel" /><br />
         /// Endpoint:<br />
         /// WSS /v2/ws/public (channel: ticker)
         /// </para>
@@ -42,7 +42,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Subscribe to ticker updates for multiple symbols
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/websocket/public/Tickers-Channel" /><br />
+        /// <a href="https://www.bitget.com/docs/classic/websocket/contract/public/Tickers-Channel" /><br />
         /// Endpoint:<br />
         /// WSS /v2/ws/public (channel: ticker)
         /// </para>
@@ -58,7 +58,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Subscribe to trade updates for a symbol
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/websocket/public/New-Trades-Channel" /><br />
+        /// <a href="https://www.bitget.com/docs/classic/websocket/contract/public/New-Trades-Channel" /><br />
         /// Endpoint:<br />
         /// WSS /v2/ws/public (channel: trade)
         /// </para>
@@ -74,7 +74,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Subscribe to trade updates for multiple symbols
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/websocket/public/New-Trades-Channel" /><br />
+        /// <a href="https://www.bitget.com/docs/classic/websocket/contract/public/New-Trades-Channel" /><br />
         /// Endpoint:<br />
         /// WSS /v2/ws/public (channel: trade)
         /// </para>
@@ -90,7 +90,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Subscribe to kline/candlestick updates for a symbol
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/websocket/public/Candlesticks-Channel" /><br />
+        /// <a href="https://www.bitget.com/docs/classic/websocket/contract/public/Candlesticks-Channel" /><br />
         /// Endpoint:<br />
         /// WSS /v2/ws/public (channel: candle{interval})
         /// </para>
@@ -107,7 +107,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Subscribe to kline/candlestick updates for symbols
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/websocket/public/Candlesticks-Channel" /><br />
+        /// <a href="https://www.bitget.com/docs/classic/websocket/contract/public/Candlesticks-Channel" /><br />
         /// Endpoint:<br />
         /// WSS /v2/ws/public (channel: candle{interval})
         /// </para>
@@ -124,7 +124,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Subscribe to order book updates for a symbol
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/websocket/public/Order-Book-Channel" /><br />
+        /// <a href="https://www.bitget.com/docs/classic/websocket/contract/public/Order-Book-Channel" /><br />
         /// Endpoint:<br />
         /// WSS /v2/ws/public (channel: books{depth})
         /// </para>
@@ -141,7 +141,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Subscribe to order book updates for symbols
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/websocket/public/Order-Book-Channel" /><br />
+        /// <a href="https://www.bitget.com/docs/classic/websocket/contract/public/Order-Book-Channel" /><br />
         /// Endpoint:<br />
         /// WSS /v2/ws/public (channel: books{depth})
         /// </para>
@@ -158,7 +158,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Subscribe to account balance updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/websocket/private/Account-Channel" /><br />
+        /// <a href="https://www.bitget.com/docs/classic/websocket/contract/private/Account-Channel" /><br />
         /// Endpoint:<br />
         /// WSS /v2/ws/private (channel: account)
         /// </para>
@@ -173,7 +173,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Subscribe to position updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/websocket/private/Positions-Channel" /><br />
+        /// <a href="https://www.bitget.com/docs/classic/websocket/contract/private/Positions-Channel" /><br />
         /// Endpoint:<br />
         /// WSS /v2/ws/private (channel: positions)
         /// </para>
@@ -188,7 +188,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Subscribe to user trade updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/websocket/private/Positions-Channel" /><br />
+        /// <a href="https://www.bitget.com/docs/classic/websocket/contract/private/Fill-Channel" /><br />
         /// Endpoint:<br />
         /// WSS /v2/ws/private (channel: fill)
         /// </para>
@@ -203,7 +203,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Subscribe to user order updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/websocket/private/Positions-Channel" /><br />
+        /// <a href="https://www.bitget.com/docs/classic/websocket/contract/private/Order-Channel" /><br />
         /// Endpoint:<br />
         /// WSS /v2/ws/private (channel: orders)
         /// </para>
@@ -218,7 +218,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Subscribe to trigger order updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/websocket/private/Plan-Order-Channel" /><br />
+        /// <a href="https://www.bitget.com/docs/classic/websocket/contract/private/Plan-Order-Channel" /><br />
         /// Endpoint:<br />
         /// WSS /v2/ws/private (channel: orders-algo)
         /// </para>
@@ -233,7 +233,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Subscribe to position history/closing updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/websocket/private/History-Positions-Channel" /><br />
+        /// <a href="https://www.bitget.com/docs/classic/websocket/contract/private/History-Positions-Channel" /><br />
         /// Endpoint:<br />
         /// WSS /v2/ws/private (channel: positions-history)
         /// </para>
@@ -248,7 +248,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Subscribe to equity updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/websocket/private/Equity-Channel" /><br />
+        /// <a href="https://www.bitget.com/docs/classic/websocket/contract/private/Equity-Channel" /><br />
         /// Endpoint:<br />
         /// WSS /v2/ws/private (channel: equity)
         /// </para>
@@ -262,7 +262,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Subscribe to ADL notification updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/websocket/private/ADL-Notification-Channel" /><br />
+        /// <a href="https://www.bitget.com/docs/classic/websocket/contract/private/ADL-Notification-Channel" /><br />
         /// Endpoint:<br />
         /// WSS /v2/ws/private (channel: adl-noti)
         /// </para>

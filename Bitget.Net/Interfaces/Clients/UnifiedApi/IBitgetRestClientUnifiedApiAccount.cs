@@ -16,7 +16,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Get balances
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/account/Get-Account" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/account/assets-balance#get-account-assets" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/account/assets<br />
         /// </para>
@@ -28,7 +28,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Get funding assets
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/account/Get-Account-Funding-Assets" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/account/assets-balance#get-account-funding-assets" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/account/funding-assets<br />
         /// </para>
@@ -41,7 +41,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Get account config
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/account/Get-Account-Setting" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/account/account-settings#get-account-setting" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/account/settings<br />
         /// </para>
@@ -53,7 +53,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Set leverage
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/account/Change-Leverage" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/account/account-settings#change-leverage" /><br />
         /// Endpoint:<br />
         /// POST /api/v3/account/set-leverage<br />
         /// </para>
@@ -82,7 +82,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Set holding mode
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/account/Change-Position-Mode" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/account/account-settings#change-position-mode" /><br />
         /// Endpoint:<br />
         /// POST /api/v3/account/set-hold-mode<br />
         /// </para>
@@ -95,7 +95,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// 
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/account/Get-Financial-Records" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/account/assets-balance#get-financial-records" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/account/financial-records<br />
         /// </para>
@@ -122,7 +122,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Get funding account financial records. Requires Unified account management read permission.
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/account/Get-Funding-Financial-Records" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/account/assets-balance#get-funding-financial-records" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/account/funding-financial-records<br />
         /// </para>
@@ -140,7 +140,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Get repayable assets
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/account/Get-Repayable-Coins" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/account/margin-borrow#get-repayable-coins" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/account/repayable-coins<br />
         /// </para>
@@ -152,7 +152,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Get payment assets
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/account/Get-Payment-Coins" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/account/margin-borrow#get-payment-coins" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/account/payment-coins<br />
         /// </para>
@@ -164,7 +164,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Manual repayment
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/account/Repay" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/account/margin-borrow#repay" /><br />
         /// Endpoint:<br />
         /// POST /api/v3/account/repay<br />
         /// </para>
@@ -181,7 +181,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Get convert records
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/account/Get-Convert-Records" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/account/margin-borrow#get-convert-records" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/account/convert-records<br />
         /// </para>
@@ -206,7 +206,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Get the transfer records of Main-Sub account
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/account/transfer/SubAccount-Transfer-Get" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/account/deposit-withdrawal#get-main-sub-account-transfer-records" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/account/sub-transfer-record<br />
         /// </para>
@@ -235,7 +235,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Switch deduct mode
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/account/Switch-Deduct" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/account/account-settings#switch-deduct" /><br />
         /// Endpoint:<br />
         /// POST /api/v3/account/switch-deduct<br />
         /// </para>
@@ -248,7 +248,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Set deposit account for an asset
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/account/Deposit-Account" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/account/deposit-withdrawal#set-up-deposit-account" /><br />
         /// Endpoint:<br />
         /// POST /api/v3/account/deposit-account<br />
         /// </para>
@@ -265,7 +265,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Get BGB deduct status
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/account/Get-Deduct-Info" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/account/account-settings#get-deduct-info" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/account/deduct-info<br />
         /// </para>
@@ -277,7 +277,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Get fee rates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/account/Get-Account-Fee-Rate" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/account/assets-balance#get-account-fee-rate" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/account/fee-rate<br />
         /// </para>
@@ -294,7 +294,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Switch to classic account mode
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/account/Switch-Account" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/account/account-settings#switch-account" /><br />
         /// Endpoint:<br />
         /// POST /api/v3/account/switch<br />
         /// </para>
@@ -306,7 +306,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Get switch to classic account mode status
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/account/Get-Switch-Status" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/account/account-settings#get-switch-status" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/account/switch-status<br />
         /// </para>
@@ -318,7 +318,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Get max transferable quantity for an asset
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/account/Get-Max-Transferable" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/account/assets-balance#get-max-transferable" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/account/max-transferable<br />
         /// </para>
@@ -331,7 +331,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Get max open interest
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/account/Get-OI-Limit" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/account/risk-position#get-oi-limit" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/account/open-interest-limit<br />
         /// </para>
@@ -348,7 +348,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Get account info
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/account/Get-Account-Info" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/account/account-settings#get-account-info" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/account/info<br />
         /// </para>
@@ -384,7 +384,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Get delta info
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/account/Get-Delta-Info" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/account/account-settings#get-delta-info" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/account/delta-info<br />
         /// </para>
@@ -396,7 +396,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Set account mode
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/account/Adjust-Account-Mode" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/account/account-settings#adjust-account-mode" /><br />
         /// Endpoint:<br />
         /// POST /api/v3/account/adjust-account-mode<br />
         /// </para>
@@ -415,7 +415,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Get transferable assets
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/account/transfer/Get-Transfer-Coins" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/account/deposit-withdrawal#get-transferable-coins" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/account/transferable-coins<br />
         /// </para>
@@ -432,7 +432,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Transfer
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/account/transfer/" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/account/deposit-withdrawal#transfer" /><br />
         /// Endpoint:<br />
         /// POST /api/v3/account/transfer<br />
         /// </para>
@@ -457,7 +457,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Get deposit address
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/account/deposit/Get-Deposit-Address" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/account/deposit-withdrawal#get-deposit-address" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/account/deposit-address<br />
         /// </para>
@@ -476,7 +476,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Get deposit records
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/account/deposit/Get-Deposit-Records" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/account/deposit-withdrawal#get-deposit-records" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/account/deposit-records<br />
         /// </para>
@@ -501,7 +501,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Withdraw
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/account/withdrawal/" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/account/deposit-withdrawal#withdrawal" /><br />
         /// Endpoint:<br />
         /// POST /api/v3/account/withdrawal<br />
         /// </para>
@@ -544,7 +544,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Get withdrawal records
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/account/withdrawal/Get-Withdrawal-Records" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/account/deposit-withdrawal#get-withdrawal-records" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/account/withdrawal-records<br />
         /// </para>
@@ -571,7 +571,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Get withdrawal address book
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/account/withdrawal/Get-Withdraw-Address" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/account/deposit-withdrawal#get-withdraw-address-book" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/account/withdraw-address<br />
         /// </para>
@@ -592,7 +592,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Cancel a pending withdrawal
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/account/withdrawal/Cancel-Withdrawal" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/account/deposit-withdrawal#cancel-withdrawal" /><br />
         /// Endpoint:<br />
         /// POST /api/v3/account/cancel-withdrawal<br />
         /// </para>

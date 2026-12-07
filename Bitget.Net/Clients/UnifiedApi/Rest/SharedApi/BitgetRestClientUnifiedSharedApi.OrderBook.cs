@@ -79,7 +79,7 @@ namespace Bitget.Net.Clients.UnifiedApi
             var result = await _api.ExchangeData.GetOrderBookAsync(
                 GetCategory(request),
                 symbol,
-                request.Limit ?? 20,
+                request.Limit ?? 1000,
                 ct).ConfigureAwait(false);
             if (!result.Success)
                 return HttpResult.Fail<SharedOrderBook>(result);

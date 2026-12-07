@@ -13,8 +13,8 @@ namespace Bitget.Net.Interfaces.Clients.BrokerApiV2
         /// Get Agent Direct commissions
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/classic/affiliate/customerInfo/GetDirectCommissions" /><br />
-        /// <a href="https://www.bitget.com/zh-CN/api-doc/classic/affiliate/customerInfo/GetDirectCommissions" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-affiliate-customer-info/classic-affiliate-customerinfo#get-agent-direct-commissions" /><br />
+        /// <a href="https://www.bitget.com/zh-CN/docs/catalog/classic-affiliate-customer-info/classic-affiliate-customerinfo#get-agent-direct-commissions" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/broker/customer-commissions
         /// </para>
@@ -34,8 +34,8 @@ namespace Bitget.Net.Interfaces.Clients.BrokerApiV2
         /// Get agent customers
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/classic/affiliate/customerInfo/GetCustomerList" /><br />
-        /// <a href="https://www.bitget.com/zh-CN/api-doc/classic/affiliate/customerInfo/GetCustomerList" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-affiliate-customer-info/classic-affiliate-customerinfo#get-agent-customer-list" /><br />
+        /// <a href="https://www.bitget.com/zh-CN/docs/catalog/classic-affiliate-customer-info/classic-affiliate-customerinfo#get-agent-customer-list" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/broker/customer-list
         /// </para>
@@ -54,8 +54,8 @@ namespace Bitget.Net.Interfaces.Clients.BrokerApiV2
         /// Get Agent SubCustomer List
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/classic/affiliate/customerInfo/GetSubCustomerList" /><br />
-        /// <a href="https://www.bitget.com/zh-CN/api-doc/classic/affiliate/customerInfo/GetSubCustomerList" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-affiliate-customer-info/classic-affiliate-customerinfo#get-agent-subcustomer-list" /><br />
+        /// <a href="https://www.bitget.com/zh-CN/docs/catalog/classic-affiliate-customer-info/classic-affiliate-customerinfo#get-agent-subcustomer-list" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/broker/sub-customer-list
         /// </para>

@@ -14,7 +14,7 @@ namespace Bitget.Net.Clients.UnifiedApi
     {
         #region Subscribe To Order Book Updates
 
-        public SubscribeOrderBookOptions SubscribeOrderBookOptions { get; } = new SubscribeOrderBookOptions(_exchangeName, false, [1, 5])
+        public SubscribeOrderBookOptions SubscribeOrderBookOptions { get; } = new SubscribeOrderBookOptions(_exchangeName, false, [1, 5], false)
         {
             SupportsMultipleSymbols = true,
             MaxSymbolCount = 50,
@@ -56,7 +56,7 @@ namespace Bitget.Net.Clients.UnifiedApi
 
         #region Subscribe To Incremental Order Book Updates
 
-        public SubscribeIncrementalOrderBookOptions SubscribeIncrementalOrderBookOptions { get; } = new SubscribeIncrementalOrderBookOptions(_exchangeName, false, [50], SharedOrderBookSubscriptionType.SnapshotThenIncremental)
+        public SubscribeIncrementalOrderBookOptions SubscribeIncrementalOrderBookOptions { get; } = new SubscribeIncrementalOrderBookOptions(_exchangeName, false, [], true, SharedOrderBookSubscriptionType.SnapshotThenIncremental)
         {
             SupportsMultipleSymbols = true,
             MaxSymbolCount = 50,
@@ -75,14 +75,14 @@ namespace Bitget.Net.Clients.UnifiedApi
             var result = await _api.SubscribeToOrderBookUpdatesAsync(
                 productType,
                 symbols,
-                request.Limit ?? 50,
+                null,
                 update =>
                 {
                     foreach (var item in update.Data)
                     {
                         handler(update.ToType(new SharedIncrementalOrderBook(
                             SharedQuantityType.BaseAsset,
-                            null, // pseq doesn't seem to be provided in the update
+                            item.PreviousSequence == 0 ? null : item.PreviousSequence + 1,
                             item.Sequence,
                             item.Asks,
                             item.Bids
@@ -97,7 +97,7 @@ namespace Bitget.Net.Clients.UnifiedApi
 
         #endregion
 
-        #region Subscribe To Order Book Updates
+        #region Subscribe To Book Ticker Updates
 
         public SubscribeBookTickerOptions SubscribeBookTickerOptions { get; } = new SubscribeBookTickerOptions(_exchangeName, false)
         {
