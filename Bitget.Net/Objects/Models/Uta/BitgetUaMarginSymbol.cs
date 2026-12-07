@@ -95,50 +95,10 @@ public record BitgetUaMarginSymbol
     [JsonPropertyName("maintainTime")]
     public DateTime? MaintainTime { get; set; }
     /// <summary>
-    /// ["<c>isIsolatedBaseBorrowable</c>"] Is isolated base borrowable
-    /// </summary>
-    [JsonPropertyName("isIsolatedBaseBorrowable")]
-    public bool IsIsolatedBaseBorrowable { get; set; }
-    /// <summary>
-    /// ["<c>isIsolatedQuotedBorrowable</c>"] Is isolated quoted borrowable
-    /// </summary>
-    [JsonPropertyName("isIsolatedQuotedBorrowable")]
-    public bool IsIsolatedQuotedBorrowable { get; set; }
-    /// <summary>
-    /// ["<c>warningRiskRatio</c>"] Warning risk ratio
-    /// </summary>
-    [JsonPropertyName("warningRiskRatio")]
-    public decimal WarningRiskRatio { get; set; }
-    /// <summary>
-    /// ["<c>liquidationRiskRatio</c>"] Liquidation risk ratio
-    /// </summary>
-    [JsonPropertyName("liquidationRiskRatio")]
-    public decimal LiquidationRiskRatio { get; set; }
-    /// <summary>
-    /// ["<c>maxCrossedLeverage</c>"] Max crossed leverage
-    /// </summary>
-    [JsonPropertyName("maxCrossedLeverage")]
-    public decimal MaxCrossedLeverage { get; set; }
-    /// <summary>
-    /// ["<c>maxIsolatedLeverage</c>"] Max isolated leverage
-    /// </summary>
-    [JsonPropertyName("maxIsolatedLeverage")]
-    public decimal MaxIsolatedLeverage { get; set; }
-    /// <summary>
-    /// ["<c>userMinBorrow</c>"] User min borrow
-    /// </summary>
-    [JsonPropertyName("userMinBorrow")]
-    public decimal UserMinBorrow { get; set; }
-    /// <summary>
     /// ["<c>areaSymbol</c>"] Area symbol
     /// </summary>
     [JsonPropertyName("areaSymbol")]
     public bool AreaSymbol { get; set; }
-    /// <summary>
-    /// ["<c>maxLeverage</c>"] Max leverage
-    /// </summary>
-    [JsonPropertyName("maxLeverage")]
-    public decimal MaxLeverage { get; set; }
     /// <summary>
     /// ["<c>symbolType</c>"] Symbol type
     /// </summary>

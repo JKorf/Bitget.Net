@@ -160,5 +160,10 @@ public record BitgetUaStrategyOrder
     /// </summary>
     [JsonPropertyName("marginMode")]
     public MarginMode? MarginMode { get; set; }
+    /// <summary>
+    /// ["<c>tpslMode</c>"] TP/SL mode
+    /// </summary>
+    [JsonPropertyName("tpslMode")]
+    public TpslMode? TpSlMode { get; set; }
 }
 

@@ -1,6 +1,7 @@
-﻿using System;
+﻿using Bitget.Net.Enums;
+using Bitget.Net.Enums.Uta;
+using System;
 using System.Text.Json.Serialization;
-using Bitget.Net.Enums;
 
 namespace Bitget.Net.Objects.Models;
 
@@ -111,5 +112,20 @@ public record BitgetUaBalancesAsset
     /// </summary>
     [JsonPropertyName("locked")]
     public decimal Locked { get; set; }
+    /// <summary>
+    /// ["<c>bonus</c>"] Bonus
+    /// </summary>
+    [JsonPropertyName("bonus")]
+    public decimal? Bonus { get; set; }
+    /// <summary>
+    /// ["<c>interestBase</c>"] Interest base
+    /// </summary>
+    [JsonPropertyName("interestBase")]
+    public decimal? InterestBase { get; set; }
+    /// <summary>
+    /// ["<c>collateralLimitStatus</c>"] Collateral limit status
+    /// </summary>
+    [JsonPropertyName("collateralLimitStatus")]
+    public CollateralLimitStatus? CollateralLimitStatus { get; set; }
 }
 

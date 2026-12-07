@@ -211,5 +211,10 @@ public record BitgetUaFuturesSymbol
     /// </summary>
     [JsonPropertyName("isin")]
     public string? Isin { get; set; }
+    /// <summary>
+    /// ["<c>unrealizedProfitLimit</c>"] Is there a unrealized profit limit
+    /// </summary>
+    [JsonPropertyName("unrealizedProfitLimit")]
+    public bool UnrealizedProfitLimit { get; set; }
 }
 
