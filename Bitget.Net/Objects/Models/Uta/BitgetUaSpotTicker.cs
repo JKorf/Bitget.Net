@@ -73,12 +73,12 @@ public record BitgetUaSpotTicker
     /// ["<c>volume24h</c>"] Volume 24h
     /// </summary>
     [JsonPropertyName("volume24h")]
-    public decimal Volume { get; set; }
+    public decimal? Volume { get; set; }
     /// <summary>
     /// ["<c>turnover24h</c>"] Turnover 24h
     /// </summary>
     [JsonPropertyName("turnover24h")]
-    public decimal Turnover { get; set; }
+    public decimal? Turnover { get; set; }
     /// <summary>
     /// ["<c>platformTurnover24h</c>"] Platform turnover 24h
     /// </summary>
