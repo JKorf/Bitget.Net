@@ -114,5 +114,26 @@ public record BitgetUaMarginSymbol
     /// </summary>
     [JsonPropertyName("maxMarketOrderAmount")]
     public decimal? MaxMarketOrderQuantity { get; set; }
+    /// <summary>
+    /// ["<c>isin</c>"] Isin
+    /// </summary>
+    [JsonPropertyName("isin")]
+    public string? Isin { get; set; }
+    /// <summary>
+    /// ["<c>fullName</c>"] Full name
+    /// </summary>
+    [JsonPropertyName("fullName")]
+    public string? Fullname { get; set; }
+    /// <summary>
+    /// ["<c>marketRegion</c>"] Market region
+    /// </summary>
+    [JsonPropertyName("marketRegion")]
+    public string? MarketRegion { get; set; }
+    /// <summary>
+    /// ["<c>instrumentType</c>"] Instrument type
+    /// </summary>
+    [JsonPropertyName("instrumentType")]
+    public InstrumentType? InstrumentType { get; set; }
+
 }
 
