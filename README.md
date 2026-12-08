@@ -240,6 +240,21 @@ Make a one time donation in a crypto currency of your choice. If you prefer to d
 Alternatively, sponsor me on Github using [Github Sponsors](https://github.com/sponsors/JKorf).
 
 ## Release notes
+* Version 4.13.0 - 08 Dec 2026
+    * Updated CryptoExchange.Net to v13.6.0
+    * Added Bonus, InterestBase and CollateralLimitStatus to BitgetUaBalance model
+    * Added UnrealizedProfitLimit to BitgetUaFuturesSymbol model
+    * Added TpSlMode to BitgetUaStrategyOrder model
+    * Added UnifiedApi to BitgetSharedApiClient API registrations
+    * Added BitgetClientOrderBookFactory and IClientOrderBookFactory DI service
+    * Added additional mapping for typo'd BitgetUaFundingRate.BaselnterestRate response
+    * Added Isin, Fullname, MarketRegion and InstrumentType to BitgetUaMarginSymbol model
+    * Added SinglePositionRatio, TotalPositionRatio to BitgetUaOpenInterestLimit model
+    * Updated default Shared API order book limits to the max available limit
+    * Updated BitgetUaSpotTicker Volume, Turnover properties to nullable decimal to fix deserialization issue
+    * Updated xml documentation references
+    * Removed deprecated properties from BitgetUaMarginSymbol model
+
 * Version 4.12.0 - 27 Nov 2026
     * Updated CryptoExchange.Net to v13.4.0
     * Added MarginMode to BitgetUaStrategyOrder model
