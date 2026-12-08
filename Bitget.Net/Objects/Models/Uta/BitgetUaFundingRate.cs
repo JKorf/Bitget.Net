@@ -54,6 +54,10 @@ public record BitgetUaFundingRate
     /// </summary>
     [JsonPropertyName("baseInterestRate")]
     public decimal BaseInterestRate { get; set; }
+
+    // Typo'd return from the API
+    [JsonInclude, JsonPropertyName("baselnterestRate")]
+    internal decimal BaselnterestRate { set => BaseInterestRate = value; }
     /// <summary>
     /// ["<c>impactMarginNotional</c>"] Impact margin notional
     /// </summary>
