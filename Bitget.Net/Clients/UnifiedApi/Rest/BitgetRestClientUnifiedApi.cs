@@ -81,14 +81,14 @@ namespace Bitget.Net.Clients.UnifiedApi
             return HttpResult.Ok<T>(result, result.Data.Data!);
         }
 
-        internal async Task<HttpResult> SendAsync(RequestDefinition definition, Parameters? parameters, CancellationToken cancellationToken, int? weight = null, Dictionary<string, string>? requestHeaders = null)
+        internal async Task<HttpResult<BitgetResponse>> SendAsync(RequestDefinition definition, Parameters? parameters, CancellationToken cancellationToken, int? weight = null, Dictionary<string, string>? requestHeaders = null)
         {
             var result = await base.SendAsync<BitgetResponse>(definition, parameters, cancellationToken, requestHeaders, weight).ConfigureAwait(false);
             if (!result.Success)
                 return result;
 
             if (result.Data.Code != 0)
-                return HttpResult.Fail(result, new ServerError(result.Data.Code.ToString(), GetErrorInfo(result.Data.Code, result.Data.Message!)));
+                return HttpResult.Fail<BitgetResponse>(result, new ServerError(result.Data.Code.ToString(), GetErrorInfo(result.Data.Code, result.Data.Message!)));
 
             return result;
         }

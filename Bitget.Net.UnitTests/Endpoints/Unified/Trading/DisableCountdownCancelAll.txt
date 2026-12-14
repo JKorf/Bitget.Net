@@ -1,0 +1,10 @@
+POST
+/api/v3/trade/countdown-cancel-all
+true
+BodyParams: {"countdown": "0"}
+{
+  "code": "00000",
+  "msg": "success",
+  "requestTime": 1728625801912,
+  "data": null
+}

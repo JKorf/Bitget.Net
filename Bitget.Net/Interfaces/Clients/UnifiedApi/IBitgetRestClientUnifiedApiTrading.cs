@@ -128,6 +128,21 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
             CancellationToken ct = default);
 
         /// <summary>
+        /// Start, renew or disable automatic cancellation of all open orders on the unified account.
+        /// Each call replaces the previous countdown. Bitget may require separate approval for this endpoint.
+        /// <para>
+        /// Docs:<br />
+        /// <a href="https://www.bitget.com/docs/catalog/trading/order-management#countdown-cancel-all" /><br />
+        /// Endpoint:<br />
+        /// POST /api/v3/trade/countdown-cancel-all<br />
+        /// </para>
+        /// </summary>
+        /// <param name="countdown">["<c>countdown</c>"] 5 to 60 whole seconds, or zero to disable without cancelling orders.</param>
+        /// <param name="ct">Cancellation token</param>
+        /// <returns>The exchange request time in UTC.</returns>
+        Task<HttpResult<DateTime>> CountdownCancelAllAsync(TimeSpan countdown, CancellationToken ct = default);
+
+        /// <summary>
         /// 
         /// <para>
         /// Docs:<br />
