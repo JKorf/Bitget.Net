@@ -27,7 +27,7 @@ namespace Bitget.Net.Clients.FuturesApiV2
     /// <inheritdoc />
     internal partial class BitgetSocketClientFuturesApi : SocketApiClient<BitgetEnvironment, BitgetAuthenticationProviderV2, BitgetCredentials>, IBitgetSocketClientFuturesApi
     {
-        private readonly BitgetSocketClientFuturesSharedApi _sharedApi;
+        private readonly Lazy<BitgetSocketClientFuturesSharedApi> _sharedApi;
 
         protected override ErrorMapping ErrorMapping => BitgetErrors.SocketErrors;
 
@@ -37,7 +37,7 @@ namespace Bitget.Net.Clients.FuturesApiV2
         {
             RateLimiter = BitgetExchange.RateLimiter.Websocket;
 
-            _sharedApi = new BitgetSocketClientFuturesSharedApi(this);
+            _sharedApi = new(() => new BitgetSocketClientFuturesSharedApi(this));
 
             RegisterPeriodicQuery(
                 "Ping",
@@ -60,8 +60,8 @@ namespace Bitget.Net.Clients.FuturesApiV2
 
         public override ISocketMessageHandler CreateMessageConverter(WebSocketMessageType messageType) => new BitgetSocketFuturesMessageConverter();
 
-        public IBitgetSocketClientFuturesApiShared SharedClient => _sharedApi;
-        public IBitgetSocketClientFuturesSharedApi SharedApi => _sharedApi;
+        public IBitgetSocketClientFuturesApiShared SharedClient => _sharedApi.Value;
+        public IBitgetSocketClientFuturesSharedApi SharedApi => _sharedApi.Value;
 
         /// <inheritdoc />
         public override string FormatSymbol(string baseAsset, string quoteAsset, TradingMode tradingMode, DateTime? deliverTime = null)
