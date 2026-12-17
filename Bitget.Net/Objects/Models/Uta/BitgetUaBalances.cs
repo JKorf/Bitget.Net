@@ -123,6 +123,11 @@ public record BitgetUaBalancesAsset
     [JsonPropertyName("interestBase")]
     public decimal? InterestBase { get; set; }
     /// <summary>
+    /// ["<c>loan</c>"] Borrowed
+    /// </summary>
+    [JsonPropertyName("loan")]
+    public decimal? Borrowed { get; set; }
+    /// <summary>
     /// ["<c>collateralLimitStatus</c>"] Collateral limit status
     /// </summary>
     [JsonPropertyName("collateralLimitStatus")]
