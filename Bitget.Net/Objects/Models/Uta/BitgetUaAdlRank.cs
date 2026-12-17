@@ -25,6 +25,12 @@ public record BitgetUaAdlRank
     /// </summary>
     [JsonPropertyName("adlRank")]
     public decimal AdlRank { get; set; }
+
+    /// <summary>
+    /// ["<c>adlPositionRank</c>"] Adl position rank
+    /// </summary>
+    [JsonPropertyName("adlPositionRank")]
+    public decimal AdlPositionRank { get; set; }
     /// <summary>
     /// ["<c>holdSide</c>"] Hold side
     /// </summary>
