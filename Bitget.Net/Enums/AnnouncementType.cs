@@ -44,6 +44,21 @@ namespace Bitget.Net.Enums
         /// ["<c>symbol_delisting</c>"] Delisting update
         /// </summary>
         [Map("symbol_delisting")]
-        SymbolDelisting
+        SymbolDelisting,
+        /// <summary>
+        /// ["<c>trading_competitions_promotions</c>"] Trading competitions and promotions
+        /// </summary>
+        [Map("trading_competitions_promotions")]
+        TradingCompetitionsPromotions,
+        /// <summary>
+        /// ["<c>institutional_services</c>"] Institutional services
+        /// </summary>
+        [Map("institutional_services")]
+        InstitutionalServices,
+        /// <summary>
+        /// ["<c>fiat</c>"] Fiat
+        /// </summary>
+        [Map("fiat")]
+        Fiat
     }
 }
