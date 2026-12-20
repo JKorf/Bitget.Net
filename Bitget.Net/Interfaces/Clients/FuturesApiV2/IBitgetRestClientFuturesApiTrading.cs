@@ -14,7 +14,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Get a position
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/position/get-single-position" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-position/classic-contract-position#get-single-position" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/mix/position/single-position
         /// </para>
@@ -30,7 +30,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Get all positions
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/position/get-all-position" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-position/classic-contract-position#get-all-positions" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/mix/position/all-position
         /// </para>
@@ -45,7 +45,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Get position history
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/position/Get-History-Position" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-position/classic-contract-position#get-historical-position" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/mix/position/history-position
         /// </para>
@@ -64,7 +64,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Place a new order
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/trade/Place-Order" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-trade/classic-contract-trade#place-order" /><br />
         /// Endpoint:<br />
         /// POST /api/v2/mix/order/place-order
         /// </para>
@@ -110,7 +110,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Place multiple orders in a single call
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/trade/Batch-Order" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-trade/classic-contract-trade#batch-order" /><br />
         /// Endpoint:<br />
         /// POST /api/v2/mix/order/batch-place-order
         /// </para>
@@ -134,7 +134,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Edit an order
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/trade/Modify-Order" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-trade/classic-contract-trade#modify-order" /><br />
         /// Endpoint:<br />
         /// POST /api/v2/mix/order/modify-order
         /// </para>
@@ -166,7 +166,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Cancel an order
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/trade/Cancel-Order" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-trade/classic-contract-trade#cancel-order" /><br />
         /// Endpoint:<br />
         /// POST /api/v2/mix/order/cancel-order
         /// </para>
@@ -190,7 +190,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Cancel multiple orders. Make sure to check the individual order responses for success
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/trade/Batch-Cancel-Orders" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-trade/classic-contract-trade#batch-cancel" /><br />
         /// Endpoint:<br />
         /// POST /api/v2/mix/order/batch-cancel-orders
         /// </para>
@@ -212,7 +212,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Get order details
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/trade/Get-Order-Details" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-trade/classic-contract-trade#get-order-detail" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/mix/order/detail
         /// </para>
@@ -234,7 +234,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Get open orders
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/trade/Get-Orders-Pending" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-trade/classic-contract-trade#get-pending-orders" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/mix/order/orders-pending
         /// </para>
@@ -266,7 +266,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Get closed orders
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/trade/Get-Orders-History" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-trade/classic-contract-trade#get-history-order" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/mix/order/orders-history
         /// </para>
@@ -296,7 +296,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Cancel all orders matching the filters
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/trade/Cancel-All-Orders" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-trade/classic-contract-trade#cancel-all-orders" /><br />
         /// Endpoint:<br />
         /// POST /api/v2/mix/order/cancel-all-orders
         /// </para>
@@ -316,7 +316,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Get user trades
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/trade/Get-Order-Fills" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-trade/classic-contract-trade#get-order-fill-details" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/mix/order/fills
         /// </para>
@@ -344,7 +344,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Get historical user trades
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/trade/Get-Fill-History" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-trade/classic-contract-trade#get-historical-transaction-details" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/mix/order/fill-history
         /// </para>
@@ -372,7 +372,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Close positions by market order
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/trade/Flash-Close-Position" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-trade/classic-contract-trade#flash-close-position" /><br />
         /// Endpoint:<br />
         /// POST /api/v2/mix/order/close-positions
         /// </para>
@@ -392,7 +392,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Place a take profit / stop loss order
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/plan/Place-Tpsl-Order" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-plan/classic-contract-plan#stop-profit-and-stop-loss-plan-orders" /><br />
         /// Endpoint:<br />
         /// POST /api/v2/mix/order/place-tpsl-order
         /// </para>
@@ -430,7 +430,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Place a new trigger order
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/plan/Place-Plan-Order" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-plan/classic-contract-plan#place-trigger-order" /><br />
         /// Endpoint:<br />
         /// POST /api/v2/mix/order/place-plan-order
         /// </para>
@@ -486,7 +486,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Get trigger order sub orders
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/plan/Plan-Sub-Orders" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-plan/classic-contract-plan#trigger-sub-order" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/mix/order/plan-sub-order
         /// </para>
@@ -506,7 +506,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Edit an existing trigger order
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/plan/Modify-Plan-Order" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-plan/classic-contract-plan#modify-trigger-order" /><br />
         /// Endpoint:<br />
         /// POST /api/v2/mix/order/modify-plan-order
         /// </para>
@@ -548,7 +548,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Edit an existing tp/sl order
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/plan/Modify-Tpsl-Order" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-plan/classic-contract-plan#modify-the-stop-profit-and-stop-loss-plan-order" /><br />
         /// Endpoint:<br />
         /// POST /api/v2/mix/order/modify-tpsl-order
         /// </para>
@@ -582,7 +582,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Get open trigger orders
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/plan/get-orders-plan-pending" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-plan/classic-contract-plan#get-pending-trigger-order" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/mix/order/orders-plan-pending
         /// </para>
@@ -614,7 +614,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Get closed trigger orders
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/plan/orders-plan-history" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-plan/classic-contract-plan#get-history-trigger-order" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/mix/order/orders-plan-history
         /// </para>
@@ -648,7 +648,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Cancel trigger orders matching the parameters
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/plan/Cancel-Plan-Order" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-plan/classic-contract-plan#cancel-trigger-order" /><br />
         /// Endpoint:<br />
         /// POST /api/v2/mix/order/cancel-plan-order
         /// </para>
@@ -672,7 +672,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Set the Tp/Sl for an open position
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/plan/Place-Pos-Tpsl-Order" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-plan/classic-contract-plan#simultaneous-stop-profit-and-stop-loss-plan-orders" /><br />
         /// Endpoint:<br />
         /// POST /api/v2/mix/order/place-pos-tpsl
         /// </para>

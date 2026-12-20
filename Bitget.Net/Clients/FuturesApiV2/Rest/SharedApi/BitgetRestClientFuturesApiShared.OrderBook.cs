@@ -35,7 +35,7 @@ namespace Bitget.Net.Clients.FuturesApiV2
             var result = await _api.ExchangeData.GetOrderBookAsync(
                 GetProductType(request.TradingMode, request.ExchangeParameters),
                 request.Symbol!.GetSymbol(FormatSymbol),
-                limit: request.Limit,
+                limit: request.Limit ?? 1000,
                 ct: ct).ConfigureAwait(false);
             if (!result.Success)
                 return HttpResult.Fail<SharedOrderBook>(result);

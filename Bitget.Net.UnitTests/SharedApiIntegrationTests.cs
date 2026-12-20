@@ -1,3 +1,4 @@
+using Bitget.Net.Enums.Uta;
 using Bitget.Net.Interfaces.Clients;
 using Bitget.Net.Interfaces.Clients.FuturesApiV2;
 using Bitget.Net.Interfaces.Clients.SpotApiV2;
@@ -22,6 +23,7 @@ namespace Bitget.Net.UnitTests
         public override async Task RunAsync()
         {
             ExchangeParameters.SetStaticParameter("Bitget", "ProductType", "UsdtFutures");
+            ExchangeParameters.SetStaticParameter("Bitget", "ProductCategory", ProductCategory.UsdtFutures);
             await ExecuteAsync();
         }
 

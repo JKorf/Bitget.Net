@@ -24,5 +24,15 @@ public record BitgetUaOpenInterestLimit
     /// </summary>
     [JsonPropertyName("totalNotionalValue")]
     public decimal TotalNotionalValue { get; set; }
+    /// <summary>
+    /// ["<c>singlePositionRatio</c>"] Single position ratio
+    /// </summary>
+    [JsonPropertyName("singlePositionRatio")]
+    public decimal? SinglePositionRatio { get; set; }
+    /// <summary>
+    /// ["<c>totalPositionRatio</c>"] Total position ratio
+    /// </summary>
+    [JsonPropertyName("totalPositionRatio")]
+    public decimal? TotalPositionRatio { get; set; }
 }
 

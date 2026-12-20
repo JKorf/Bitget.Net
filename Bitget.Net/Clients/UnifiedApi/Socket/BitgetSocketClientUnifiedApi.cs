@@ -33,7 +33,7 @@ namespace Bitget.Net.Clients.UnifiedApi
     /// <inheritdoc />
     internal partial class BitgetSocketClientUnifiedApi : SocketApiClient<BitgetEnvironment, BitgetAuthenticationProviderV2, BitgetCredentials>, IBitgetSocketClientUnifiedApi
     {
-        private readonly IBitgetSocketClientUnifiedSharedApi _sharedApi;
+        private readonly Lazy<IBitgetSocketClientUnifiedSharedApi> _sharedApi;
 
         internal new BitgetSocketOptions ClientOptions => (BitgetSocketOptions)base.ClientOptions;
 
@@ -45,7 +45,7 @@ namespace Bitget.Net.Clients.UnifiedApi
         {
             RateLimiter = BitgetExchange.RateLimiter.Websocket;
 
-            _sharedApi = new BitgetSocketClientUnifiedSharedApi(this);
+            _sharedApi = new(() => new BitgetSocketClientUnifiedSharedApi(this));
 
             RegisterPeriodicQuery(
                 "Ping",
@@ -63,7 +63,7 @@ namespace Bitget.Net.Clients.UnifiedApi
         }
         #endregion
         /// <inheritdoc />
-        public IBitgetSocketClientUnifiedSharedApi SharedApi => _sharedApi;
+        public IBitgetSocketClientUnifiedSharedApi SharedApi => _sharedApi.Value;
 
         /// <inheritdoc />
         protected override IMessageSerializer CreateSerializer() => new SystemTextJsonMessageSerializer(SerializerOptions.WithConverters(BitgetExchange._serializerContext));

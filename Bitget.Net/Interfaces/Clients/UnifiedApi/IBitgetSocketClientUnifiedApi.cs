@@ -25,7 +25,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Subscribe to ticker updates for a spot symbol
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/websocket/public/Tickers-Channel" /><br />
+        /// <a href="https://www.bitget.com/docs/uta/websocket/public/Tickers-Channel" /><br />
         /// Endpoint:<br />
         /// WSS /v3/ws/public (channel: ticker)
         /// </para>
@@ -40,7 +40,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Subscribe to ticker updates for spot symbols
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/websocket/public/Tickers-Channel" /><br />
+        /// <a href="https://www.bitget.com/docs/uta/websocket/public/Tickers-Channel" /><br />
         /// Endpoint:<br />
         /// WSS /v3/ws/public (channel: ticker)
         /// </para>
@@ -55,7 +55,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Subscribe to ticker updates for a symbol
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/websocket/public/Tickers-Channel" /><br />
+        /// <a href="https://www.bitget.com/docs/uta/websocket/public/Tickers-Channel" /><br />
         /// Endpoint:<br />
         /// WSS /v3/ws/public (channel: ticker)
         /// </para>
@@ -71,7 +71,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Subscribe to ticker updates for symbols
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/websocket/public/Tickers-Channel" /><br />
+        /// <a href="https://www.bitget.com/docs/uta/websocket/public/Tickers-Channel" /><br />
         /// Endpoint:<br />
         /// WSS /v3/ws/public (channel: ticker)
         /// </para>
@@ -87,7 +87,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Subscribe to kline updates for a symbol
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/websocket/public/Candlesticks-Channel" /><br />
+        /// <a href="https://www.bitget.com/docs/uta/websocket/public/Candlesticks-Channel" /><br />
         /// Endpoint:<br />
         /// WSS /v3/ws/public (channel: kline)
         /// </para>
@@ -104,7 +104,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Subscribe to kline updates for a symbol
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/websocket/public/Candlesticks-Channel" /><br />
+        /// <a href="https://www.bitget.com/docs/uta/websocket/public/Candlesticks-Channel" /><br />
         /// Endpoint:<br />
         /// WSS /v3/ws/public (channel: kline)
         /// </para>
@@ -121,7 +121,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Subscribe to book updates for a symbol
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/websocket/public/Order-Book-Channel" /><br />
+        /// <a href="https://www.bitget.com/docs/uta/websocket/public/Order-Book-Channel" /><br />
         /// Endpoint:<br />
         /// WSS /v3/ws/public (channel: depth)
         /// </para>
@@ -138,7 +138,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Subscribe to book updates for symbols
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/websocket/public/Order-Book-Channel" /><br />
+        /// <a href="https://www.bitget.com/docs/uta/websocket/public/Order-Book-Channel" /><br />
         /// Endpoint:<br />
         /// WSS /v3/ws/public (channel: depth)
         /// </para>
@@ -155,7 +155,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Subscribe to trade updates for a symbol
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/websocket/public/New-Trades-Channel" /><br />
+        /// <a href="https://www.bitget.com/docs/uta/websocket/public/New-Trades-Channel" /><br />
         /// Endpoint:<br />
         /// WSS /v3/ws/public (channel: publicTrade)
         /// </para>
@@ -171,7 +171,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Subscribe to trade updates for symbols
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/websocket/public/New-Trades-Channel" /><br />
+        /// <a href="https://www.bitget.com/docs/uta/websocket/public/New-Trades-Channel" /><br />
         /// Endpoint:<br />
         /// WSS /v3/ws/public (channel: publicTrade)
         /// </para>
@@ -292,7 +292,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Subscribe to liquidation updates for symbols
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/websocket/public/Liquidation-Channel" /><br />
+        /// <a href="https://www.bitget.com/docs/uta/websocket/public/Liquidation-Channel" /><br />
         /// Endpoint:<br />
         /// WSS /v3/ws/public (channel: liquidation)
         /// </para>
@@ -307,7 +307,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Subscribe to account balance updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/websocket/private/Account-Channel" /><br />
+        /// <a href="https://www.bitget.com/docs/uta/websocket/private/Account-Channel" /><br />
         /// Endpoint:<br />
         /// WSS /v3/ws/private (channel: account)
         /// </para>
@@ -321,7 +321,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Subscribe to position updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/websocket/private/Positions-Channel" /><br />
+        /// <a href="https://www.bitget.com/docs/uta/websocket/private/Positions-Channel" /><br />
         /// Endpoint:<br />
         /// WSS /v3/ws/private (channel: position)
         /// </para>
@@ -335,7 +335,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Subscribe to user order updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/websocket/private/Order-Channel" /><br />
+        /// <a href="https://www.bitget.com/docs/uta/websocket/private/Order-Channel" /><br />
         /// Endpoint:<br />
         /// WSS /v3/ws/private (channel: order)
         /// </para>
@@ -349,7 +349,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Subscribe to user trade updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/websocket/private/Fill-Channel" /><br />
+        /// <a href="https://www.bitget.com/docs/uta/websocket/private/Fill-Channel" /><br />
         /// Endpoint:<br />
         /// WSS /v3/ws/private (channel: fill)
         /// </para>
@@ -363,7 +363,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Subscribe to user trade updates 
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/websocket/private/Fast-Fill-Channel" /><br />
+        /// <a href="https://www.bitget.com/docs/uta/websocket/private/Fast-Fill-Channel" /><br />
         /// Endpoint:<br />
         /// WSS /v3/ws/private (channel: fast-fill)
         /// </para>
@@ -377,7 +377,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Subscribe to user strategy order updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/websocket/private/Strategy-Order-Channel" /><br />
+        /// <a href="https://www.bitget.com/docs/uta/websocket/private/Strategy-Order-Channel" /><br />
         /// Endpoint:<br />
         /// WSS /v3/ws/private (channel: strategy-order)
         /// </para>
@@ -391,7 +391,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Subscribe to user ADL notifications
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/websocket/private/ADL-Notification-Channel" /><br />
+        /// <a href="https://www.bitget.com/docs/uta/websocket/private/ADL-Notification-Channel" /><br />
         /// Endpoint:<br />
         /// WSS /v3/ws/private (channel: adl-notification)
         /// </para>
@@ -405,7 +405,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Place a new order
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/websocket/private/Place-Order-Channel" /><br />
+        /// <a href="https://www.bitget.com/docs/uta/websocket/private/Place-Order-Channel" /><br />
         /// Endpoint:<br />
         /// WSS /v3/ws/private (topic: place-order)
         /// </para>
@@ -460,7 +460,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Edit an open order
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/websocket/private/Modify-Order-Channel" /><br />
+        /// <a href="https://www.bitget.com/docs/uta/websocket/private/Modify-Order-Channel" /><br />
         /// Endpoint:<br />
         /// POST /api/v3/trade/modify-order<br />
         /// </para>
@@ -487,7 +487,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Cancel an open order
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/trade/Cancel-Order" /><br />
+        /// <a href="https://www.bitget.com/docs/uta/websocket/private/Cancel-Order-Channel" /><br />
         /// Endpoint:<br />
         /// POST /api/v3/trade/cancel-order<br />
         /// </para>

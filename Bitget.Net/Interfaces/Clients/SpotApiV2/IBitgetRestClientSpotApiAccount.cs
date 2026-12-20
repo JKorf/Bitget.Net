@@ -13,7 +13,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get funding balances
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/common/account/Funding-Assets" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-common-account/classic-common-account#funding-assets" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/account/funding-assets
         /// </para>
@@ -25,7 +25,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get trading fee for a symbol
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/common/public/Get-Trade-Rate" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-common-public/classic-common#get-trade-rate" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/common/trade-rate
         /// </para>
@@ -40,7 +40,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get asset valuation per account type
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/common/account/All-Account-Balance" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-common-account/classic-common-account#assets-overview" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/account/all-account-balance
         /// </para>
@@ -53,7 +53,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get account info
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/account/Get-Account-Info" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-spot-account/classic-spot-account#get-account-information" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/spot/account/info
         /// </para>
@@ -66,7 +66,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get spot account balances
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/account/Get-Account-Assets" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-spot-account/classic-spot-account#get-account-assets" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/spot/account/assets
         /// </para>
@@ -79,7 +79,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Set the account to receive deposits in for an asset
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/account/Modify-Deposit-Account" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-spot-account/classic-spot-account#modify-deposit-account" /><br />
         /// Endpoint:<br />
         /// POST /api/v2/spot/wallet/modify-deposit-account
         /// </para>
@@ -94,7 +94,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get account ledger
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/account/Get-Account-Bills" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-spot-account/classic-spot-account#get-account-bills" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/spot/account/bills
         /// </para>
@@ -114,7 +114,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Transfer funds between accounts
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/account/Wallet-Transfer" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-spot-account/classic-spot-account#transfer" /><br />
         /// Endpoint:<br />
         /// POST /api/v2/spot/wallet/transfer
         /// </para>
@@ -133,7 +133,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get list of assets that can be transfered between accounts
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/account/Get-Transfer-Coins" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-spot-account/classic-spot-account#get-transferable-coin-list" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/spot/wallet/transfer-coin-info
         /// </para>
@@ -148,7 +148,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Withdraw asset
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/account/Wallet-Withdrawal" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-spot-account/classic-spot-account#withdraw" /><br />
         /// Endpoint:<br />
         /// POST /api/v2/spot/wallet/withdrawal
         /// </para>
@@ -171,7 +171,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get transfer history
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/account/Get-Account-TransferRecords" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-spot-account/classic-spot-account#get-transfer-record" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/spot/account/transferRecords
         /// </para>
@@ -192,7 +192,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Set BGB fee deduction enabled status
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/account/Switch-Deduct" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-spot-account/classic-spot-account#switch-bgb-deduct" /><br />
         /// Endpoint:<br />
         /// POST /api/v2/spot/account/switch-deduct
         /// </para>
@@ -206,7 +206,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get BGB deduct status
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/account/Get-Deduct-Info" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-spot-account/classic-spot-account#get-bgb-deduct-info" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/spot/account/deduct-info
         /// </para>
@@ -219,7 +219,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get deposit address
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/account/Get-Deposit-Address" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-spot-account/classic-spot-account#get-deposit-address" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/spot/wallet/deposit-address
         /// </para>
@@ -234,7 +234,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Cancel a withdrawal
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/account/Cancel-Withdrawal" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-spot-account/classic-spot-account#cancel-withdrawal" /><br />
         /// Endpoint:<br />
         /// POST /api/v2/spot/wallet/cancel-withdrawal
         /// </para>
@@ -248,7 +248,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get withdrawal history 
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/account/Get-Withdraw-Record" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-spot-account/classic-spot-account#get-withdrawal-records" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/spot/wallet/withdrawal-records
         /// </para>
@@ -268,7 +268,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get deposit history
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/account/Get-Deposit-Record" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-spot-account/classic-spot-account#get-deposit-records" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/spot/wallet/deposit-records
         /// </para>
@@ -287,7 +287,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Transfer assets between subaccounts or parent and subaccount
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/account/Sub-Transfer" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-spot-account/classic-spot-account#sub-transfer" /><br />
         /// Endpoint:<br />
         /// POST /api/v2/spot/wallet/subaccount-transfer
         /// </para>
@@ -308,7 +308,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get subaccount balances
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/account/Get-Subaccount-Assets" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-spot-account/classic-spot-account#get-sub-accounts-assets" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/spot/account/subaccount-assets
         /// </para>
@@ -325,7 +325,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get transfer history between master and sub account
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/account/Get-SubAccount-TransferRecords" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-spot-account/classic-spot-account#get-mainsub-transfer-record" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/spot/account/sub-main-trans-record
         /// </para>
@@ -345,7 +345,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get sub account deposit address
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/account/Get-SubAccount-Deposit-Address" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-spot-account/classic-spot-account#get-subaccount-deposit-address" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/spot/wallet/subaccount-deposit-address
         /// </para>
@@ -361,7 +361,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get deposit records for a sub account
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/spot/account/Get-SubAccount-Deposit-Record" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-spot-account/classic-spot-account#get-subaccount-deposit-records" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/spot/wallet/subaccount-deposit-records
         /// </para>

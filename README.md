@@ -147,6 +147,7 @@ CryptoExchange.Net also provides [shared access to different exchange APIs](http
 |Bitfinex|[JKorf/Bitfinex.Net](https://github.com/JKorf/Bitfinex.Net)|[![Nuget version](https://img.shields.io/nuget/v/Bitfinex.net.svg?style=flat-square)](https://www.nuget.org/packages/Bitfinex.Net)|
 |Bitstamp|[JKorf/Bitstamp.Net](https://github.com/JKorf/Bitstamp.Net)|[![Nuget version](https://img.shields.io/nuget/v/Bitstamp.Net.svg?style=flat-square)](https://www.nuget.org/packages/Bitstamp.Net)|
 |Bitunix|[JKorf/Bitunix.Net](https://github.com/JKorf/Bitunix.Net)|[![Nuget version](https://img.shields.io/nuget/v/Bitunix.Net.svg?style=flat-square)](https://www.nuget.org/packages/Bitunix.Net)|
+|Bitvavo|[JKorf/Bitvavo.Net](https://github.com/JKorf/Bitvavo.Net)|[![Nuget version](https://img.shields.io/nuget/v/JKorf.Bitvavo.Net.svg?style=flat-square)](https://www.nuget.org/packages/JKorf.Bitvavo.Net)|
 |BloFin|[JKorf/BloFin.Net](https://github.com/JKorf/BloFin.Net)|[![Nuget version](https://img.shields.io/nuget/v/BloFin.net.svg?style=flat-square)](https://www.nuget.org/packages/BloFin.Net)|
 |Bybit|[JKorf/Bybit.Net](https://github.com/JKorf/Bybit.Net)|[![Nuget version](https://img.shields.io/nuget/v/Bybit.net.svg?style=flat-square)](https://www.nuget.org/packages/Bybit.Net)|
 |Coinbase|[JKorf/Coinbase.Net](https://github.com/JKorf/Coinbase.Net)|[![Nuget version](https://img.shields.io/nuget/v/JKorf.Coinbase.Net.svg?style=flat-square)](https://www.nuget.org/packages/JKorf.Coinbase.Net)|
@@ -238,7 +239,35 @@ Make a one time donation in a crypto currency of your choice. If you prefer to d
 ### Sponsor
 Alternatively, sponsor me on Github using [Github Sponsors](https://github.com/sponsors/JKorf).
 
+## Disclaimer
+
+Bitget.Net is developed with care, and efforts are made to address issues as they’re discovered. Bugs can still occur. To the extent permitted by applicable law, no responsibility is accepted for any loss of funds arising from use of the library.
+
+Bitget.Net may include a default client reference on supported order requests. Bitget may use this reference to provide compensation that supports ongoing development and maintenance. The reference serves as attribution at no additional cost to you.
+
 ## Release notes
+* Version 4.14.0 - 17 Dec 2026
+    * Updated CryptoExchange.Net to v13.9.0
+    * Updated Shared API implementations to Lazy to reduce overhead when not used
+    * Added AdlPositionRank to BitgetUaAdlRank model
+    * Added TradingCompetitionsPromotions, InstitutionalServices and Fiat values to AnnouncementType enum
+    * Added Borrowed to BitgetUaBalancesAsset model
+
+* Version 4.13.0 - 08 Dec 2026
+    * Updated CryptoExchange.Net to v13.6.0
+    * Added Bonus, InterestBase and CollateralLimitStatus to BitgetUaBalance model
+    * Added UnrealizedProfitLimit to BitgetUaFuturesSymbol model
+    * Added TpSlMode to BitgetUaStrategyOrder model
+    * Added UnifiedApi to BitgetSharedApiClient API registrations
+    * Added BitgetClientOrderBookFactory and IClientOrderBookFactory DI service
+    * Added additional mapping for typo'd BitgetUaFundingRate.BaselnterestRate response
+    * Added Isin, Fullname, MarketRegion and InstrumentType to BitgetUaMarginSymbol model
+    * Added SinglePositionRatio, TotalPositionRatio to BitgetUaOpenInterestLimit model
+    * Updated default Shared API order book limits to the max available limit
+    * Updated BitgetUaSpotTicker Volume, Turnover properties to nullable decimal to fix deserialization issue
+    * Updated xml documentation references
+    * Removed deprecated properties from BitgetUaMarginSymbol model
+
 * Version 4.12.0 - 27 Nov 2026
     * Updated CryptoExchange.Net to v13.4.0
     * Added MarginMode to BitgetUaStrategyOrder model

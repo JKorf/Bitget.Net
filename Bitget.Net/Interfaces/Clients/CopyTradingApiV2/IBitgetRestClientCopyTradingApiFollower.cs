@@ -11,7 +11,7 @@ namespace Bitget.Net.Interfaces.Clients.CopyTradingApiV2
     {
         /// <summary>
         /// Get My Traders
-        /// <para><a href="https://www.bitget.com/api-doc/copytrading/future-copytrade/follower/Query-Traders" /></para>
+        /// <para><a href="https://www.bitget.com/docs/catalog/classic-copytrading-future-follower/classic-copytrading-future-copytrade-follower#get-my-traders" /></para>
         /// </summary>
         /// <param name="startTime">Start time (The maximum time span supported is three months. The default end time is three months if no value is set for the end time. )</param>
         /// <param name="endTime">End time (The maximum time span supported is three months. The default start time is three months ago if no value is set for the start time. )</param>
@@ -23,7 +23,7 @@ namespace Bitget.Net.Interfaces.Clients.CopyTradingApiV2
 
         /// <summary>
         /// Get Current Tracking Orders
-        /// <para><a href="https://www.bitget.com/api-doc/copytrading/future-copytrade/follower/Query-Current-Orders" /></para>
+        /// <para><a href="https://www.bitget.com/docs/catalog/classic-copytrading-future-follower/classic-copytrading-future-copytrade-follower#get-current-tracking-orders" /></para>
         /// </summary>
         /// <param name="productType">Product type</param>
         /// <param name="idLessThan">Separate page content before this ID is requested (older data), and the value input should be the end ID of the corresponding interface.</param>

@@ -15,7 +15,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Place a new order
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/trade/Place-Order" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/trading/order-management#place-order" /><br />
         /// Endpoint:<br />
         /// POST /api/v3/trade/place-order<br />
         /// </para>
@@ -70,7 +70,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Edit an open order
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/trade/Modify-Order" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/trading/order-management#modify-order" /><br />
         /// Endpoint:<br />
         /// POST /api/v3/trade/modify-order<br />
         /// </para>
@@ -97,7 +97,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Cancel an open order
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/trade/Cancel-Order" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/trading/order-management#cancel-order" /><br />
         /// Endpoint:<br />
         /// POST /api/v3/trade/cancel-order<br />
         /// </para>
@@ -114,7 +114,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Cancel all orders matching the parameters
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/trade/Cancel-All-Order" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/trading/order-management#cancel-all-orders" /><br />
         /// Endpoint:<br />
         /// POST /api/v3/trade/cancel-symbol-order<br />
         /// </para>
@@ -131,7 +131,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// 
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/trade/Close-All-Positions" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/trading/position-management#close-all-positions" /><br />
         /// Endpoint:<br />
         /// POST /api/v3/trade/close-positions<br />
         /// </para>
@@ -150,7 +150,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Get order by id
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/trade/Get-Order-Details" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/trading/order-management#get-order-details" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/trade/order-info<br />
         /// </para>
@@ -167,7 +167,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// 
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/trade/Get-Order-Pending" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/trading/order-management#get-open-orders" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/trade/unfilled-orders<br />
         /// </para>
@@ -192,7 +192,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Get order history
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/trade/Get-Order-History" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/trading/order-management#get-order-history" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/trade/history-orders<br />
         /// </para>
@@ -217,7 +217,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Get user trades
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/trade/Get-Order-Fills" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/trading/order-management#get-fill-history" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/trade/fills<br />
         /// </para>
@@ -242,7 +242,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Get open positions
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/trade/Get-Position" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/trading/position-management#get-position-info" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/position/current-position<br />
         /// </para>
@@ -261,7 +261,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Get position history
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/trade/Get-Position-History" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/trading/position-management#get-positions-history" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/position/history-position<br />
         /// </para>
@@ -286,7 +286,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Get ADL ranking
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/trade/Get-Position-ADL-Rank" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/trading/position-management#get-position-adl-rank" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/position/adlRank<br />
         /// </para>
@@ -298,7 +298,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Get max open available
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/trade/Get-Max-Open-Available" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/trading/position-management#get-max-open-available" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/account/max-open-available<br />
         /// </para>
@@ -323,7 +323,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Place a new strategy order
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/strategy/Place-Strategy-Order" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/trading/strategy-trading#place-strategy-order" /><br />
         /// Endpoint:<br />
         /// POST /api/v3/trade/place-strategy-order<br />
         /// </para>
@@ -380,7 +380,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// 
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/strategy/Modify-Strategy-Order" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/trading/strategy-trading#modify-strategy-order" /><br />
         /// Endpoint:<br />
         /// POST /api/v3/trade/modify-strategy-order<br />
         /// </para>
@@ -423,7 +423,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Cancel a strategy order
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/strategy/Cancel-Strategy-Order" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/trading/strategy-trading#cancel-strategy-order" /><br />
         /// Endpoint:<br />
         /// POST /api/v3/trade/cancel-strategy-order<br />
         /// </para>
@@ -440,7 +440,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Get open strategy orders
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/strategy/Get-Unfilled-Strategy-Orders" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/trading/strategy-trading#unfilled-strategy-orders" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/trade/unfilled-strategy-orders<br />
         /// </para>
@@ -457,7 +457,7 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// Get closed strategy orders
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/uta/strategy/Get-History-Strategy-Orders" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/trading/strategy-trading#history-strategy-orders" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/trade/history-strategy-orders<br />
         /// </para>

@@ -12,9 +12,9 @@
   <PropertyGroup>
     <PackageId>JK.Bitget.Net</PackageId>
     <Authors>JKorf</Authors>
-    <PackageVersion>4.12.0</PackageVersion>
-    <AssemblyVersion>4.12.0</AssemblyVersion>
-    <FileVersion>4.12.0</FileVersion>
+    <PackageVersion>4.14.0</PackageVersion>
+    <AssemblyVersion>4.14.0</AssemblyVersion>
+    <FileVersion>4.14.0</FileVersion>
     <Description>A high-performance .NET client library for the Bitget REST and WebSocket APIs, providing strongly typed models, automatic WebSocket reconnection, client-side rate limiting, local order book support, and seamless integration with other CryptoExchange.Net based clients.</Description>
     <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
     <PackageTags>Bitget;Bitget.Net;Bitget.com;Bitget Client;Bitget API;CryptoCurrency;CryptoCurrency Exchange;CryptoExchange.Net;ccxt</PackageTags>
@@ -45,7 +45,7 @@
     <ContinuousIntegrationBuild>true</ContinuousIntegrationBuild>
   </PropertyGroup>
   <ItemGroup Label="Deterministic Build" Condition="'$(Configuration)' == 'Release'">
-    <PackageReference Include="Microsoft.SourceLink.GitHub" Version="10.0.401">
+    <PackageReference Include="Microsoft.SourceLink.GitHub" Version="11.0.101">
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
@@ -60,7 +60,7 @@
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
-    <PackageReference Include="CryptoExchange.Net" Version="13.4.0" />
+    <PackageReference Include="CryptoExchange.Net" Version="13.9.0" />
     <PackageReference Include="Microsoft.CodeAnalysis.NetAnalyzers" Version="11.0.100">
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>

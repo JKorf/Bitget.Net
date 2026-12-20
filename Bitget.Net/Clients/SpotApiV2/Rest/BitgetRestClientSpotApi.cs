@@ -20,7 +20,7 @@ namespace Bitget.Net.Clients.SpotApiV2
     /// <inheritdoc />
     internal partial class BitgetRestClientSpotApi : RestApiClient<BitgetEnvironment, BitgetAuthenticationProviderV2, BitgetCredentials>, IBitgetRestClientSpotApi
     {
-        private readonly BitgetRestClientSpotSharedApi _sharedApi;
+        private readonly Lazy<BitgetRestClientSpotSharedApi> _sharedApi;
 
         protected override ErrorMapping ErrorMapping => BitgetErrors.RestErrors;
         /// <inheritdoc />
@@ -33,9 +33,9 @@ namespace Bitget.Net.Clients.SpotApiV2
         public IBitgetRestClientSpotApiTrading Trading { get; }
 
         /// <inheritdoc />
-        public IBitgetRestClientSpotApiShared SharedClient => _sharedApi;
+        public IBitgetRestClientSpotApiShared SharedClient => _sharedApi.Value;
         /// <inheritdoc />
-        public IBitgetRestClientSpotSharedApi SharedApi => _sharedApi;
+        public IBitgetRestClientSpotSharedApi SharedApi => _sharedApi.Value;
 
         /// <inheritdoc />
         public new BitgetRestOptions ClientOptions => (BitgetRestOptions)base.ClientOptions;
@@ -49,7 +49,7 @@ namespace Bitget.Net.Clients.SpotApiV2
         {
             _baseClient = baseClient;
 
-            _sharedApi = new BitgetRestClientSpotSharedApi(this);
+            _sharedApi = new(() => new BitgetRestClientSpotSharedApi(this));
 
             Account = new BitgetRestClientSpotApiAccount(this);
             Margin = new BitgetRestClientSpotApiMargin(this);

@@ -11,7 +11,7 @@ namespace Bitget.Net.Interfaces.Clients.CopyTradingApiV2
     {
         /// <summary>
         /// Get Copy Trade Symbol Settings
-        /// <para><a href="https://www.bitget.com/api-doc/copytrading/future-copytrade/trader/Trader-Get-Config-Query-Symbols" /></para>
+        /// <para><a href="https://www.bitget.com/docs/catalog/classic-copytrading-future-trader/classic-copytrading-future-copytrade-trader#get-copy-trade-symbol-settings" /></para>
         /// </summary>
         /// <param name="productType">Product type</param>
         /// <param name="ct">Cancellation token</param>

@@ -13,7 +13,7 @@ namespace Bitget.Net.Clients.FuturesApiV2
     {
         #region Subscribe To Order Book Updates
 
-        public SubscribeOrderBookOptions SubscribeOrderBookOptions { get; } = new SubscribeOrderBookOptions(_exchangeName, false, new[] { 1, 5, 15 })
+        public SubscribeOrderBookOptions SubscribeOrderBookOptions { get; } = new SubscribeOrderBookOptions(_exchangeName, false, new[] { 1, 5, 15 }, false)
         {
             SupportsMultipleSymbols = true,
             MaxSymbolCount = 50,

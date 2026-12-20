@@ -35,7 +35,9 @@ namespace Bitget.Net.Clients
                 restClient.SpotApiV2.SharedApi,
                 socketClient.SpotApiV2.SharedApi,
                 restClient.FuturesApiV2.SharedApi,
-                socketClient.FuturesApiV2.SharedApi
+                socketClient.FuturesApiV2.SharedApi,
+                restClient.UnifiedApi.SharedApi,
+                socketClient.UnifiedApi.SharedApi
                 )
         {
             SpotRest = restClient.SpotApiV2.SharedApi;

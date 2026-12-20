@@ -14,7 +14,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Get balance
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/account/Get-Single-Account" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-account/classic-contract-account#get-single-account" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/mix/account/account
         /// </para>
@@ -30,7 +30,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Get balances
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/classic/contract/account/Get-Account-List" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-account/classic-contract-account#get-account-list" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/mix/account/accounts
         /// </para>
@@ -44,7 +44,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Set leverage
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/account/Change-Leverage" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-account/classic-contract-account#change-leverage" /><br />
         /// Endpoint:<br />
         /// POST /api/v2/mix/account/set-leverage
         /// </para>
@@ -64,7 +64,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Adjust margin
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/account/Change-Margin" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-account/classic-contract-account#adjust-position-margin" /><br />
         /// Endpoint:<br />
         /// POST /api/v2/mix/account/set-margin
         /// </para>
@@ -82,7 +82,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Set margin mode
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/account/Change-Margin-Mode" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-account/classic-contract-account#change-margin-mode" /><br />
         /// Endpoint:<br />
         /// POST /api/v2/mix/account/set-margin-mode
         /// </para>
@@ -99,7 +99,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Set position mode
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/account/Change-Hold-Mode" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-account/classic-contract-account#change-position-mode" /><br />
         /// Endpoint:<br />
         /// POST /api/v2/mix/account/set-position-mode
         /// </para>
@@ -114,7 +114,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Get account ledger
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/account/Get-Account-Bill" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-account/classic-contract-account#get-account-bills" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/mix/account/bill
         /// </para>
@@ -134,7 +134,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Get Auto deleverage rank
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/position/Get-ADL-Rank" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-position/classic-contract-position#get-position-adl-rank" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/mix/position/adlRank
         /// </para>
@@ -148,7 +148,7 @@ namespace Bitget.Net.Interfaces.Clients.FuturesApiV2
         /// Get liquidation price
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/api-doc/contract/account/Get-Liquidation-Price" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/classic-contract-account/classic-contract-account#get-liquidation-price" /><br />
         /// Endpoint:<br />
         /// GET /api/v2/mix/account/liq-price
         /// </para>
