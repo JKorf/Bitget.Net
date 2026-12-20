@@ -137,10 +137,10 @@ namespace Bitget.Net.Interfaces.Clients.UnifiedApi
         /// POST /api/v3/trade/countdown-cancel-all<br />
         /// </para>
         /// </summary>
-        /// <param name="countdown">["<c>countdown</c>"] 5 to 60 whole seconds, or zero to disable without cancelling orders.</param>
+        /// <param name="countdownSeconds">["<c>countdown</c>"] 5 to 60 seconds, or zero to disable without cancelling orders.</param>
         /// <param name="ct">Cancellation token</param>
         /// <returns>The exchange request time in UTC.</returns>
-        Task<HttpResult<DateTime>> CountdownCancelAllAsync(TimeSpan countdown, CancellationToken ct = default);
+        Task<HttpResult<DateTime>> CountdownCancelAllAsync(int countdownSeconds, CancellationToken ct = default);
 
         /// <summary>
         /// 

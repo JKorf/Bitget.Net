@@ -147,13 +147,13 @@ namespace Bitget.Net.Clients.UnifiedApi
         #region Countdown Cancel All
 
         /// <inheritdoc />
-        public async Task<HttpResult<DateTime>> CountdownCancelAllAsync(TimeSpan countdown, CancellationToken ct = default)
+        public async Task<HttpResult<DateTime>> CountdownCancelAllAsync(int countdownSeconds, CancellationToken ct = default)
         {
-            if (countdown != TimeSpan.Zero && (countdown < TimeSpan.FromSeconds(5) || countdown > TimeSpan.FromSeconds(60) || countdown.Ticks % TimeSpan.TicksPerSecond != 0))
-                throw new ArgumentOutOfRangeException(nameof(countdown), "Specify 5 to 60 whole seconds or zero to disable the countdown.");
+            if (countdownSeconds != 0 && (countdownSeconds < 5 || countdownSeconds > 60))
+                throw new ArgumentOutOfRangeException(nameof(countdownSeconds), "Specify 5 to 60 seconds or zero to disable the countdown.");
 
             var parameters = new Parameters(BitgetExchange._parameterSerializationSettings);
-            parameters.Add("countdown", (countdown.Ticks / TimeSpan.TicksPerSecond).ToString(System.Globalization.CultureInfo.InvariantCulture));
+            parameters.Add("countdown", countdownSeconds, IntegerSerialization.String);
             var request = _definitions.GetOrCreate(HttpMethod.Post, _baseClient.BaseAddress, "/api/v3/trade/countdown-cancel-all", BitgetExchange.RateLimiter.Overall, 1, true,
                 limitGuard: new SingleLimitGuard(1, TimeSpan.FromSeconds(1), RateLimitWindowType.Sliding, keySelector: SingleLimitGuard.PerApiKey));
             // A successful response can have null data. The exchange clock is on the response envelope.

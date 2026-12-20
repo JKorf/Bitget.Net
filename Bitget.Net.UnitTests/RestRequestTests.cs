@@ -287,15 +287,14 @@ namespace Bitget.Net.UnitTests
             await tester.ValidateAsync(client => client.UnifiedApi.ExchangeData.GetIndexComponentsAsync("ETHUSDT"), "GetIndexComponents", nestedJsonProperty: "data");
         }
 
-        [TestCase(-1000)]
+        [TestCase(-1)]
         [TestCase(1)]
-        [TestCase(4999)]
-        [TestCase(5500)]
-        [TestCase(60001)]
-        public void CountdownCancelAllRejectsInvalidDurations(int milliseconds)
+        [TestCase(4)]
+        [TestCase(61)]
+        public void CountdownCancelAllRejectsInvalidDurations(int countdownSeconds)
         {
             using var client = new BitgetRestClient();
-            Assert.ThrowsAsync<ArgumentOutOfRangeException>(() => client.UnifiedApi.Trading.CountdownCancelAllAsync(TimeSpan.FromMilliseconds(milliseconds)));
+            Assert.ThrowsAsync<ArgumentOutOfRangeException>(() => client.UnifiedApi.Trading.CountdownCancelAllAsync(countdownSeconds));
         }
 
         [Test]
@@ -311,8 +310,8 @@ namespace Bitget.Net.UnitTests
             await tester.ValidateAsync(client => client.UnifiedApi.Trading.EditOrderAsync(ProductCategory.Spot, "ETHUSDT"), "EditOrder", nestedJsonProperty: "data");
             await tester.ValidateAsync(client => client.UnifiedApi.Trading.CancelOrderAsync(), "CancelOrder", nestedJsonProperty: "data");
             await tester.ValidateAsync(client => client.UnifiedApi.Trading.CancelAllOrdersAsync(ProductCategory.Spot), "CancelAllOrders", nestedJsonProperty: "data.list");
-            await tester.ValidateAsync(client => client.UnifiedApi.Trading.CountdownCancelAllAsync(TimeSpan.FromSeconds(60)), "CountdownCancelAll", nestedJsonProperty: "requestTime");
-            await tester.ValidateAsync(client => client.UnifiedApi.Trading.CountdownCancelAllAsync(TimeSpan.Zero), "DisableCountdownCancelAll", nestedJsonProperty: "requestTime");
+            await tester.ValidateAsync(client => client.UnifiedApi.Trading.CountdownCancelAllAsync(60), "CountdownCancelAll", nestedJsonProperty: "requestTime");
+            await tester.ValidateAsync(client => client.UnifiedApi.Trading.CountdownCancelAllAsync(0), "DisableCountdownCancelAll", nestedJsonProperty: "requestTime");
             await tester.ValidateAsync(client => client.UnifiedApi.Trading.ClosePositionsAsync(ProductCategory.UsdtFutures), "ClosePositions", nestedJsonProperty: "data.list");
             await tester.ValidateAsync(client => client.UnifiedApi.Trading.GetOrderAsync(), "GetOrder", nestedJsonProperty: "data", ignoreProperties: ["reduceOnly"]);
             await tester.ValidateAsync(client => client.UnifiedApi.Trading.GetOpenOrdersAsync(), "GetOpenOrders", nestedJsonProperty: "data", ignoreProperties: ["reduceOnly"]);
