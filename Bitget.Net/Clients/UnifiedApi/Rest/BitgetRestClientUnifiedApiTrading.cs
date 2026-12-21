@@ -144,6 +144,31 @@ namespace Bitget.Net.Clients.UnifiedApi
 
         #endregion
 
+        #region Countdown Cancel All
+
+        /// <inheritdoc />
+        public async Task<HttpResult<DateTime>> CountdownCancelAllAsync(int countdownSeconds, CancellationToken ct = default)
+        {
+            if (countdownSeconds != 0 && (countdownSeconds < 5 || countdownSeconds > 60))
+                throw new ArgumentOutOfRangeException(nameof(countdownSeconds), "Specify 5 to 60 seconds or zero to disable the countdown.");
+
+            var parameters = new Parameters(BitgetExchange._parameterSerializationSettings);
+            parameters.Add("countdown", countdownSeconds, IntegerSerialization.String);
+            var request = _definitions.GetOrCreate(HttpMethod.Post, _baseClient.BaseAddress, "/api/v3/trade/countdown-cancel-all", BitgetExchange.RateLimiter.Overall, 1, true,
+                limitGuard: new SingleLimitGuard(1, TimeSpan.FromSeconds(1), RateLimitWindowType.Sliding, keySelector: SingleLimitGuard.PerApiKey));
+            // A successful response can have null data. The exchange clock is on the response envelope.
+            var result = await _baseClient.SendAsync(request, parameters, ct).ConfigureAwait(false);
+            if (!result.Success)
+                return HttpResult.Fail<DateTime>(result);
+
+            if (result.Data.RequestTime == default)
+                return HttpResult.Fail<DateTime>(result, new ServerError(new ErrorInfo(ErrorType.Unknown, "Missing countdown request time.")));
+
+            return HttpResult.Ok(result, result.Data.RequestTime);
+        }
+
+        #endregion
+
         #region Close Positions
 
         /// <inheritdoc />
