@@ -1,18 +1,4 @@
 GET
 /api/v3/public/annoucements
 false
-{
-  "code": "00000",
-  "msg": "success",
-  "requestTime": 1688008631614,
-  "data": [
-    {
-      "annId": "1",
-      "annTitle": "test0629",
-      "annDesc": "Latest announcement",
-      "cTime": "1688008040000",
-      "language": "zh_CN",
-      "annUrl": "https://www.bitget.com/zh_CN/support/articles/23685"
-    }
-  ]
-}
+{"code":"00000","msg":"success","requestTime":1798028113082,"data":{"list":[{"annId":"12560603904101","annDesc":"product_updates","annTitle":"Bitget to adjust funding rate interval and maximum/minimum limits for DIAUSDT perpetual futures","annType":"product_updates","annSubType":"futures","createdTime":"1798013955706","language":"en_US","annUrl":"https://www.bitget.com/en/support/articles/12560603904101"},{"annId":"12560603904080","annDesc":"product_updates","annTitle":"Bitget to update AR,ETHFI,EIGEN collateral ratio for UTA","annType":"product_updates","annSubType":"uta","createdTime":"1798011127278","language":"en_US","annUrl":"https://www.bitget.com/en/support/articles/12560603904080"},{"annId":"12560603904079","annDesc":"maintenance_system_updates","annTitle":"Bitget announcement on resuming TLOS - Telos withdrawals","annType":"maintenance_system_updates","annSubType":"asset_maintenance","createdTime":"1798008090160","language":"en_US","annUrl":"https://www.bitget.com/en/support/articles/12560603904079"},{"annId":"12560603904078","annDesc":"maintenance_system_updates","annTitle":"Bitget announcement on resuming TLOS - Ethereum withdrawals","annType":"maintenance_system_updates","annSubType":"asset_maintenance","createdTime":"1798008080090","language":"en_US","annUrl":"https://www.bitget.com/en/support/articles/12560603904078"},{"annId":"12560603904076","annDesc":"maintenance_system_updates","annTitle":"Bitget to adjust pricing precision for BLURUSDT,GRIFFAINUSDT,HUMAUSDT,OPUSDT,RIVERUSDT,WUSDT,ZKUSDT perpetual futures","annType":"maintenance_system_updates","annSubType":"futures_maintenance","createdTime":"1797998817011","language":"en_US","annUrl":"https://www.bitget.com/en/support/articles/12560603904076"},{"annId":"12560603904074","annDesc":"maintenance_system_updates","annTitle":"Bitget announcement on resuming USDC - Binance Smart Chain withdrawals","annType":"maintenance_system_updates","annSubType":"asset_maintenance","createdTime":"1797993465127","language":"en_US","annUrl":"https://www.bitget.com/en/support/articles/12560603904074"},{"annId":"12560603904073","annDesc":"maintenance_system_updates","annTitle":"Bitget announcement on resuming VERONA - VERONA Chain deposits and withdrawals","annType":"maintenance_system_updates","annSubType":"asset_maintenance","createdTime":"1797993300121","language":"en_US","annUrl":"https://www.bitget.com/en/support/articles/12560603904073"},{"annId":"12560603904072","annDesc":"trading_competitions_promotions","annTitle":"CandyBomb x XAUT: Trade spot & stocks to share 20,000 USDT","annType":"trading_competitions_promotions","annSubType":"ongoing_activities","createdTime":"1797998437000","language":"en_US","annUrl":"https://www.bitget.com/en/support/articles/12560603904072"},{"annId":"12560603904071","annDesc":"maintenance_system_updates","annTitle":"Bitget announcement on suspending USDC - Morph network withdrawal service","annType":"maintenance_system_updates","annSubType":"asset_maintenance","createdTime":"1797989235080","language":"en_US","annUrl":"https://www.bitget.com/en/support/articles/12560603904071"},{"annId":"12560603904070","annDesc":"maintenance_system_updates","annTitle":"Bitget announcement on suspending CHZ - Chiliz Chain deposit service","annType":"maintenance_system_updates","annSubType":"asset_maintenance","createdTime":"1797988345157","language":"en_US","annUrl":"https://www.bitget.com/en/support/articles/12560603904070"}],"cursor":"12560603904070"}}

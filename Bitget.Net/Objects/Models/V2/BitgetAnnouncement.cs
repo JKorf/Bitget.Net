@@ -4,6 +4,23 @@ using System.Text.Json.Serialization;
 namespace Bitget.Net.Objects.Models.V2
 {
     /// <summary>
+    /// Announcement page
+    /// </summary>
+    public record BitgetAnnouncementPage
+    {
+        /// <summary>
+        /// ["<c>list</c>"] Announcements
+        /// </summary>
+        [JsonPropertyName("list")]
+        public BitgetAnnouncement[] List { get; set; } = [];
+        /// <summary>
+        /// ["<c>cursor</c>"] Pagination cursor
+        /// </summary>
+        [JsonPropertyName("cursor")]
+        public string? Cursor { get; set; }
+    }
+
+    /// <summary>
     /// Announcement
     /// </summary>
     public record BitgetAnnouncement
@@ -50,5 +67,7 @@ namespace Bitget.Net.Objects.Models.V2
         /// </summary>
         [JsonPropertyName("cTime")]
         public DateTime Timestamp { get; set; }
+        [JsonInclude, JsonPropertyName("createdTime")]
+        internal DateTime CreatedTime { set => Timestamp = value; }
     }
 }

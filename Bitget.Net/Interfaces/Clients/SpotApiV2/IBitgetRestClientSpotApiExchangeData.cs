@@ -27,7 +27,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// Get announcements
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.bitget.com/docs/catalog/market/market-data#get-coins" /><br />
+        /// <a href="https://www.bitget.com/docs/catalog/market/market-data#get-announcements" /><br />
         /// Endpoint:<br />
         /// GET api/v3/public/annoucements
         /// </para>
@@ -39,7 +39,7 @@ namespace Bitget.Net.Interfaces.Clients.SpotApiV2
         /// <param name="cursor">["<c>cursor</c>"] Page cursor</param>
         /// <param name="limit">["<c>limit</c>"] Max number of results</param>
         /// <param name="ct">Cancellation token</param>
-        Task<HttpResult<BitgetAnnouncement[]>> GetAnnouncementsAsync(
+        Task<HttpResult<BitgetAnnouncementPage>> GetAnnouncementsAsync(
             AnnouncementType? type = null,
             string? language = null,
             DateTime? startTime = null,

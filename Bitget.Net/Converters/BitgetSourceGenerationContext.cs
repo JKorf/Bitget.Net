@@ -298,7 +298,7 @@ namespace Bitget.Net.Converters
     [JsonSerializable(typeof(Parameters[]))]
 
     [JsonSerializable(typeof(BitgetResponse<BitgetInterestRate>))]
-    [JsonSerializable(typeof(BitgetResponse<BitgetAnnouncement[]>))]
+    [JsonSerializable(typeof(BitgetResponse<BitgetAnnouncementPage>))]
     internal partial class BitgetSourceGenerationContext : JsonSerializerContext
     {
     }

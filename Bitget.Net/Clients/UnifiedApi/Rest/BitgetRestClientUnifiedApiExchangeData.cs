@@ -32,7 +32,7 @@ namespace Bitget.Net.Clients.UnifiedApi
         }
 
         /// <inheritdoc />
-        public async Task<HttpResult<BitgetAnnouncement[]>> GetAnnouncementsAsync(
+        public async Task<HttpResult<BitgetAnnouncementPage>> GetAnnouncementsAsync(
             AnnouncementType? type = null,
             string? language = null,
             DateTime? startTime = null,
@@ -51,7 +51,7 @@ namespace Bitget.Net.Clients.UnifiedApi
 
             var request = _definitions.GetOrCreate(HttpMethod.Get, _baseClient.BaseAddress, "/api/v3/public/annoucements", BitgetExchange.RateLimiter.Overall, 1, false, preventCaching: true,
                 limitGuard: new SingleLimitGuard(20, TimeSpan.FromSeconds(1), RateLimitWindowType.Sliding));
-            var result = await _baseClient.SendAsync<BitgetAnnouncement[]>(request, parameters, ct).ConfigureAwait(false);
+            var result = await _baseClient.SendAsync<BitgetAnnouncementPage>(request, parameters, ct).ConfigureAwait(false);
             return result;
         }
 
