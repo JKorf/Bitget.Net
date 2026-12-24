@@ -20,9 +20,6 @@ namespace Bitget.Net.Clients.SpotApiV2
             var result = await _api.SubscribeToBalanceUpdatesAsync(
                 update =>
                 {
-                    if (update.UpdateType == SocketUpdateType.Snapshot)
-                        return;
-
                     handler(update.ToType<SharedBalance[]>(update.Data.Select(x =>
                         new SharedBalance(
                             SupportedTradingModes, 
