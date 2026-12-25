@@ -75,31 +75,31 @@ namespace Bitget.Net.Enums.V2
         /// ["<c>6Hutc</c>"] 6 hour UTC 0
         /// </summary>
         [Map("6Hutc")]
-        SixHourUtc,
+        SixHourUtc = 60 * 60 * 6 + 1,
         /// <summary>
         /// ["<c>12Hutc</c>"] 12 hour UTC 0
         /// </summary>
         [Map("12Hutc")]
-        TwelfHourUtc,
+        TwelfHourUtc = 60 * 60 * 12 + 1,
         /// <summary>
         /// ["<c>1Dutc</c>"] 1 day UTC 0
         /// </summary>
         [Map("1Dutc")]
-        OneDayUtc,
+        OneDayUtc = 60 * 60 * 24 + 1,
         /// <summary>
         /// ["<c>3Dutc</c>"] 3 day UTC 0
         /// </summary>
         [Map("3Dutc")]
-        ThreeDayUTC,
+        ThreeDayUTC = 60 * 60 * 24 * 3 + 1,
         /// <summary>
         /// ["<c>1Wutc</c>"] 1 week UTC 0
         /// </summary>
         [Map("1Wutc")]
-        OneWeekUtc,
+        OneWeekUtc = 60 * 60 * 24 * 7 + 1,
         /// <summary>
         /// ["<c>1Mutc</c>"] 1 month UTC 0
         /// </summary>
         [Map("1Mutc")]
-        OneMonthUtc
+        OneMonthUtc = 60 * 60 * 24 * 30 + 1
     }
 }

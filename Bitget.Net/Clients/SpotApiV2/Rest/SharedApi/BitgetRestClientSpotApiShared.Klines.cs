@@ -35,6 +35,9 @@ namespace Bitget.Net.Clients.SpotApiV2
         public async Task<HttpResult<SharedKline[]>> GetKlinesAsync(GetKlinesRequest request, PageRequest? pageRequest, CancellationToken ct)
         {
             var interval = (Enums.V2.KlineInterval)request.Interval;
+            if (request.Interval >= SharedKlineInterval.SixHours)
+                // For 6 hours and up the UTC interval is the value + 1
+                interval = (Enums.V2.KlineInterval)((int)request.Interval + 1);
 
             var validationError = GetKlinesOptions.ValidateRequest(request, this);
             if (validationError != null)
