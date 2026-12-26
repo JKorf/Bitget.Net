@@ -57,7 +57,7 @@ namespace Bitget.Net.Clients.UnifiedApi
                  symbol,
                  interval,
                  startTime: pageParams.StartTime,
-                 endTime: pageParams.EndTime,
+                 endTime: BitgetUtils.GetKlinesEndTime(pageParams.StartTime, pageParams.EndTime, request.Interval),
                  limit: limit,
                  ct: ct
                  ).ConfigureAwait(false);
@@ -71,6 +71,10 @@ namespace Bitget.Net.Clients.UnifiedApi
                     request.StartTime,
                     request.EndTime ?? DateTime.UtcNow,
                     pageParams);
+
+            // Bitget rejects a page that ends at the start time
+            if (nextPageRequest?.EndTime <= request.StartTime)
+                nextPageRequest = null;
 
             return HttpResult.Ok(result, ExchangeHelpers.ApplyFilter(result.Data, x => x.OpenTime, request.StartTime, request.EndTime, direction)
                    .Select(x =>
@@ -130,7 +134,7 @@ namespace Bitget.Net.Clients.UnifiedApi
                  interval,
                  type: Enums.Uta.KlineType.Mark,
                  startTime: pageParams.StartTime,
-                 endTime: pageParams.EndTime,
+                 endTime: BitgetUtils.GetKlinesEndTime(pageParams.StartTime, pageParams.EndTime, request.Interval),
                  limit: limit,
                  ct: ct
                  ).ConfigureAwait(false);
@@ -144,6 +148,10 @@ namespace Bitget.Net.Clients.UnifiedApi
                     request.StartTime,
                     request.EndTime ?? DateTime.UtcNow,
                     pageParams);
+
+            // Bitget rejects a page that ends at the start time
+            if (nextPageRequest?.EndTime <= request.StartTime)
+                nextPageRequest = null;
 
             return HttpResult.Ok(result, ExchangeHelpers.ApplyFilter(result.Data, x => x.OpenTime, request.StartTime, request.EndTime, direction)
                    .Select(x =>
@@ -202,7 +210,7 @@ namespace Bitget.Net.Clients.UnifiedApi
                  interval,
                  type: Enums.Uta.KlineType.Index,
                  startTime: pageParams.StartTime,
-                 endTime: pageParams.EndTime,
+                 endTime: BitgetUtils.GetKlinesEndTime(pageParams.StartTime, pageParams.EndTime, request.Interval),
                  limit: limit,
                  ct: ct
                  ).ConfigureAwait(false);
@@ -216,6 +224,10 @@ namespace Bitget.Net.Clients.UnifiedApi
                     request.StartTime,
                     request.EndTime ?? DateTime.UtcNow,
                     pageParams);
+
+            // Bitget rejects a page that ends at the start time
+            if (nextPageRequest?.EndTime <= request.StartTime)
+                nextPageRequest = null;
 
             return HttpResult.Ok(result, ExchangeHelpers.ApplyFilter(result.Data, x => x.OpenTime, request.StartTime, request.EndTime, direction)
                    .Select(x =>
