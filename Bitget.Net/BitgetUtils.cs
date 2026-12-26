@@ -50,12 +50,18 @@ namespace Bitget.Net
         /// </summary>
         public static DateTime? GetKlinesEndTime(DateTime? startTime, DateTime? endTime, SharedKlineInterval interval)
         {
-            if (startTime == null || endTime == null || startTime.Value.Ticks % TimeSpan.TicksPerMinute != 0 || endTime.Value.Ticks % TimeSpan.TicksPerMinute != 0)
+            if (endTime == null || endTime == DateTime.MinValue || endTime.Value.Ticks % TimeSpan.TicksPerMinute != 0)
                 return endTime;
 
-            // From 1 hour up nothing is returned if the kline at the start time is more than 1439 back
-            if (interval >= SharedKlineInterval.OneHour && DateTime.UtcNow - startTime.Value >= TimeSpan.FromSeconds(1439d * (int)interval))
-                return endTime;
+            if (startTime != null)
+            {
+                if (startTime >= endTime || startTime.Value.Ticks % TimeSpan.TicksPerMinute != 0)
+                    return endTime;
+
+                // From 1 hour up nothing is returned if the kline at the start time is more than 1439 back
+                if (interval >= SharedKlineInterval.OneHour && DateTime.UtcNow - startTime.Value >= TimeSpan.FromSeconds(1439d * (int)interval))
+                    return endTime;
+            }
 
             // The kline at the end time is filtered out anyway
             return endTime.Value.AddMilliseconds(-1);
