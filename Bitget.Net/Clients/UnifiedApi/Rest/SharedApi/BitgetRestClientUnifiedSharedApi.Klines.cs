@@ -67,11 +67,14 @@ namespace Bitget.Net.Clients.UnifiedApi
             var nextPageRequest = Pagination.GetNextPageRequest(
                     () => Pagination.NextPageFromTime(pageParams, result.Data.Min(x => x.OpenTime)),
                     result.Data.Length,
-                    // Stop at the first kline, Bitget rejects a page that ends at the start time
-                    result.Data.Select(x => x.OpenTime.AddMilliseconds(-2)),
+                    result.Data.Select(x => x.OpenTime),
                     request.StartTime,
                     request.EndTime ?? DateTime.UtcNow,
                     pageParams);
+
+            // Bitget rejects a page that ends at the start time
+            if (nextPageRequest?.EndTime <= request.StartTime)
+                nextPageRequest = null;
 
             return HttpResult.Ok(result, ExchangeHelpers.ApplyFilter(result.Data, x => x.OpenTime, request.StartTime, request.EndTime, direction)
                    .Select(x =>
@@ -141,11 +144,14 @@ namespace Bitget.Net.Clients.UnifiedApi
             var nextPageRequest = Pagination.GetNextPageRequest(
                     () => Pagination.NextPageFromTime(pageParams, result.Data.Min(x => x.OpenTime)),
                     result.Data.Length,
-                    // Stop at the first kline, Bitget rejects a page that ends at the start time
-                    result.Data.Select(x => x.OpenTime.AddMilliseconds(-2)),
+                    result.Data.Select(x => x.OpenTime),
                     request.StartTime,
                     request.EndTime ?? DateTime.UtcNow,
                     pageParams);
+
+            // Bitget rejects a page that ends at the start time
+            if (nextPageRequest?.EndTime <= request.StartTime)
+                nextPageRequest = null;
 
             return HttpResult.Ok(result, ExchangeHelpers.ApplyFilter(result.Data, x => x.OpenTime, request.StartTime, request.EndTime, direction)
                    .Select(x =>
@@ -214,11 +220,14 @@ namespace Bitget.Net.Clients.UnifiedApi
             var nextPageRequest = Pagination.GetNextPageRequest(
                     () => Pagination.NextPageFromTime(pageParams, result.Data.Min(x => x.OpenTime)),
                     result.Data.Length,
-                    // Stop at the first kline, Bitget rejects a page that ends at the start time
-                    result.Data.Select(x => x.OpenTime.AddMilliseconds(-2)),
+                    result.Data.Select(x => x.OpenTime),
                     request.StartTime,
                     request.EndTime ?? DateTime.UtcNow,
                     pageParams);
+
+            // Bitget rejects a page that ends at the start time
+            if (nextPageRequest?.EndTime <= request.StartTime)
+                nextPageRequest = null;
 
             return HttpResult.Ok(result, ExchangeHelpers.ApplyFilter(result.Data, x => x.OpenTime, request.StartTime, request.EndTime, direction)
                    .Select(x =>

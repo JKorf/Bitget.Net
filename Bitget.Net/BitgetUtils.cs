@@ -58,7 +58,7 @@ namespace Bitget.Net
                 if (startTime >= endTime || startTime.Value.Ticks % TimeSpan.TicksPerMinute != 0)
                     return endTime;
 
-                // From 1 hour up nothing is returned if the kline at the start time is more than 1439 back
+                // From 1 hour up Bitget returns nothing for an end time 1 ms earlier if the start time is 1439 or more klines ago
                 if (interval >= SharedKlineInterval.OneHour && DateTime.UtcNow - startTime.Value >= TimeSpan.FromSeconds(1439d * (int)interval))
                     return endTime;
             }
