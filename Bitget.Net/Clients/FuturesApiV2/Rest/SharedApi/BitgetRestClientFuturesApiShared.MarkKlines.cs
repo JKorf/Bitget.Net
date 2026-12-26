@@ -53,10 +53,12 @@ namespace Bitget.Net.Clients.FuturesApiV2
                 return HttpResult.Fail<SharedFuturesKline[]>(result);
 
             var nextPageRequest = Pagination.GetNextPageRequest(
-                    () => Pagination.NextPageFromTime(pageParams, result.Data.Min(x => x.OpenTime)),
+                    // This endpoint only returns klines that closed by the end time
+                    () => Pagination.NextPageFromTime(pageParams, result.Data.Min(x => x.OpenTime).AddMilliseconds(1)),
                     result.Data.Length,
                     result.Data.Select(x => x.OpenTime),
-                    request.StartTime,
+                    // A page with the kline at the start time is the last one
+                    request.StartTime?.AddMilliseconds(1),
                     request.EndTime ?? DateTime.UtcNow,
                     pageParams);
 
