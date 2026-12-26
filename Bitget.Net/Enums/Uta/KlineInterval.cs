@@ -60,4 +60,14 @@ public enum KlineUaInterval
     /// </summary>
     [Map("1D")]
     OneDay = 60 * 60 * 24,
+    /// <summary>
+    /// ["<c>1W</c>"] 1 week, only available via the REST API
+    /// </summary>
+    [Map("1W")]
+    OneWeek = 60 * 60 * 24 * 7,
+    /// <summary>
+    /// ["<c>1M</c>"] 1 month, only available via the REST API
+    /// </summary>
+    [Map("1M")]
+    OneMonth = 60 * 60 * 24 * 30,
 }

@@ -20,6 +20,7 @@ namespace Bitget.Net.Clients.UnifiedApi
 
         public GetKlinesOptions GetKlinesOptions { get; } = new GetKlinesOptions(_exchangeName, false, true, true, 1000, false,
             SharedKlineInterval.OneMinute,
+            SharedKlineInterval.ThreeMinutes,
             SharedKlineInterval.FiveMinutes,
             SharedKlineInterval.FifteenMinutes,
             SharedKlineInterval.ThirtyMinutes,
@@ -92,6 +93,7 @@ namespace Bitget.Net.Clients.UnifiedApi
 
         public GetMarkPriceKlinesOptions GetMarkPriceKlinesOptions { get; } = new GetMarkPriceKlinesOptions(_exchangeName, false, true, true, 1000, false,
             SharedKlineInterval.OneMinute,
+            SharedKlineInterval.ThreeMinutes,
             SharedKlineInterval.FiveMinutes,
             SharedKlineInterval.FifteenMinutes,
             SharedKlineInterval.ThirtyMinutes,
@@ -164,6 +166,7 @@ namespace Bitget.Net.Clients.UnifiedApi
 
         public GetIndexPriceKlinesOptions GetIndexPriceKlinesOptions { get; } = new GetIndexPriceKlinesOptions(_exchangeName, false, true, true, 1000, false,
             SharedKlineInterval.OneMinute,
+            SharedKlineInterval.ThreeMinutes,
             SharedKlineInterval.FiveMinutes,
             SharedKlineInterval.FifteenMinutes,
             SharedKlineInterval.ThirtyMinutes,
