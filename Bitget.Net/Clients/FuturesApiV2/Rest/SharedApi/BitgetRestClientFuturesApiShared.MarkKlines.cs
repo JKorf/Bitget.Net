@@ -29,10 +29,7 @@ namespace Bitget.Net.Clients.FuturesApiV2
 
         public async Task<HttpResult<SharedFuturesKline[]>> GetMarkPriceKlinesAsync(GetKlinesRequest request, PageRequest? pageRequest, CancellationToken ct)
         {
-            var interval = (Enums.BitgetFuturesKlineInterval)request.Interval;
-            if (request.Interval >= SharedKlineInterval.SixHours)
-                // For 6 hours and up the UTC interval is the value + 1
-                interval = (Enums.BitgetFuturesKlineInterval)((int)request.Interval + 1);
+            var interval = BitgetUtils.GetFuturesKlineInterval(request.Interval);
 
             var validationError = GetMarkPriceKlinesOptions.ValidateRequest(request, this);
             if (validationError != null)
@@ -58,9 +55,9 @@ namespace Bitget.Net.Clients.FuturesApiV2
             var nextPageRequest = Pagination.GetNextPageRequest(
                     () => Pagination.NextPageFromTime(pageParams, result.Data.Min(x => x.OpenTime)),
                     result.Data.Length,
-                    result.Data.Select(x => x.OpenTime),
-                    // A page with the kline at the start time is the last one
-                    request.StartTime?.AddMilliseconds(1),
+                    // Stop at the first kline, Bitget rejects a page that ends at the start time
+                    result.Data.Select(x => x.OpenTime.AddMilliseconds(-2)),
+                    request.StartTime,
                     request.EndTime ?? DateTime.UtcNow,
                     pageParams);
 

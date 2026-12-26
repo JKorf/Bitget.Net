@@ -56,9 +56,8 @@ namespace Bitget.Net.Clients.UnifiedApi
                  GetCategory(request),
                  symbol,
                  interval,
-                 // When the range ends on a kline's open time Bitget leaves out the first kline
-                 startTime: pageParams.StartTime?.AddMilliseconds(-1),
-                 endTime: pageParams.EndTime,
+                 startTime: pageParams.StartTime,
+                 endTime: BitgetUtils.GetKlinesEndTime(pageParams.StartTime, pageParams.EndTime, request.Interval),
                  limit: limit,
                  ct: ct
                  ).ConfigureAwait(false);
@@ -68,9 +67,9 @@ namespace Bitget.Net.Clients.UnifiedApi
             var nextPageRequest = Pagination.GetNextPageRequest(
                     () => Pagination.NextPageFromTime(pageParams, result.Data.Min(x => x.OpenTime)),
                     result.Data.Length,
-                    result.Data.Select(x => x.OpenTime),
-                    // A page with the kline at the start time is the last one
-                    request.StartTime?.AddMilliseconds(1),
+                    // Stop at the first kline, Bitget rejects a page that ends at the start time
+                    result.Data.Select(x => x.OpenTime.AddMilliseconds(-2)),
+                    request.StartTime,
                     request.EndTime ?? DateTime.UtcNow,
                     pageParams);
 
@@ -131,9 +130,8 @@ namespace Bitget.Net.Clients.UnifiedApi
                  symbol,
                  interval,
                  type: Enums.Uta.KlineType.Mark,
-                 // When the range ends on a kline's open time Bitget leaves out the first kline
-                 startTime: pageParams.StartTime?.AddMilliseconds(-1),
-                 endTime: pageParams.EndTime,
+                 startTime: pageParams.StartTime,
+                 endTime: BitgetUtils.GetKlinesEndTime(pageParams.StartTime, pageParams.EndTime, request.Interval),
                  limit: limit,
                  ct: ct
                  ).ConfigureAwait(false);
@@ -143,9 +141,9 @@ namespace Bitget.Net.Clients.UnifiedApi
             var nextPageRequest = Pagination.GetNextPageRequest(
                     () => Pagination.NextPageFromTime(pageParams, result.Data.Min(x => x.OpenTime)),
                     result.Data.Length,
-                    result.Data.Select(x => x.OpenTime),
-                    // A page with the kline at the start time is the last one
-                    request.StartTime?.AddMilliseconds(1),
+                    // Stop at the first kline, Bitget rejects a page that ends at the start time
+                    result.Data.Select(x => x.OpenTime.AddMilliseconds(-2)),
+                    request.StartTime,
                     request.EndTime ?? DateTime.UtcNow,
                     pageParams);
 
@@ -205,9 +203,8 @@ namespace Bitget.Net.Clients.UnifiedApi
                  symbol,
                  interval,
                  type: Enums.Uta.KlineType.Index,
-                 // When the range ends on a kline's open time Bitget leaves out the first kline
-                 startTime: pageParams.StartTime?.AddMilliseconds(-1),
-                 endTime: pageParams.EndTime,
+                 startTime: pageParams.StartTime,
+                 endTime: BitgetUtils.GetKlinesEndTime(pageParams.StartTime, pageParams.EndTime, request.Interval),
                  limit: limit,
                  ct: ct
                  ).ConfigureAwait(false);
@@ -217,9 +214,9 @@ namespace Bitget.Net.Clients.UnifiedApi
             var nextPageRequest = Pagination.GetNextPageRequest(
                     () => Pagination.NextPageFromTime(pageParams, result.Data.Min(x => x.OpenTime)),
                     result.Data.Length,
-                    result.Data.Select(x => x.OpenTime),
-                    // A page with the kline at the start time is the last one
-                    request.StartTime?.AddMilliseconds(1),
+                    // Stop at the first kline, Bitget rejects a page that ends at the start time
+                    result.Data.Select(x => x.OpenTime.AddMilliseconds(-2)),
+                    request.StartTime,
                     request.EndTime ?? DateTime.UtcNow,
                     pageParams);
 
