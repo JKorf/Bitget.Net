@@ -51,7 +51,8 @@ namespace Bitget.Net.Clients.SpotApiV2
             var result = await _api.ExchangeData.GetKlinesAsync(
                 symbol,
                 interval,
-                startTime: pageParams.StartTime,
+                // When the range ends on a kline's open time Bitget leaves out the first kline
+                startTime: pageParams.StartTime?.AddMilliseconds(-1),
                 endTime: pageParams.EndTime,
                 limit: limit,
                 ct: ct
@@ -63,7 +64,8 @@ namespace Bitget.Net.Clients.SpotApiV2
                     () => Pagination.NextPageFromTime(pageParams, result.Data.Min(x => x.OpenTime)),
                     result.Data.Length,
                     result.Data.Select(x => x.OpenTime),
-                    request.StartTime,
+                    // A page with the kline at the start time is the last one
+                    request.StartTime?.AddMilliseconds(1),
                     request.EndTime ?? DateTime.UtcNow,
                     pageParams);
 

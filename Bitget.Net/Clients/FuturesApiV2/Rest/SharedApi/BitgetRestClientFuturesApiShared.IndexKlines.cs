@@ -59,7 +59,8 @@ namespace Bitget.Net.Clients.FuturesApiV2
                     () => Pagination.NextPageFromTime(pageParams, result.Data.Min(x => x.OpenTime)),
                     result.Data.Length,
                     result.Data.Select(x => x.OpenTime),
-                    request.StartTime,
+                    // A page with the kline at the start time is the last one
+                    request.StartTime?.AddMilliseconds(1),
                     request.EndTime ?? DateTime.UtcNow,
                     pageParams);
 

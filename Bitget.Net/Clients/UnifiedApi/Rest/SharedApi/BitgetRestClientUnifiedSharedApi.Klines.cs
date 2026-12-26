@@ -56,7 +56,8 @@ namespace Bitget.Net.Clients.UnifiedApi
                  GetCategory(request),
                  symbol,
                  interval,
-                 startTime: pageParams.StartTime,
+                 // When the range ends on a kline's open time Bitget leaves out the first kline
+                 startTime: pageParams.StartTime?.AddMilliseconds(-1),
                  endTime: pageParams.EndTime,
                  limit: limit,
                  ct: ct
@@ -68,7 +69,8 @@ namespace Bitget.Net.Clients.UnifiedApi
                     () => Pagination.NextPageFromTime(pageParams, result.Data.Min(x => x.OpenTime)),
                     result.Data.Length,
                     result.Data.Select(x => x.OpenTime),
-                    request.StartTime,
+                    // A page with the kline at the start time is the last one
+                    request.StartTime?.AddMilliseconds(1),
                     request.EndTime ?? DateTime.UtcNow,
                     pageParams);
 
@@ -129,7 +131,8 @@ namespace Bitget.Net.Clients.UnifiedApi
                  symbol,
                  interval,
                  type: Enums.Uta.KlineType.Mark,
-                 startTime: pageParams.StartTime,
+                 // When the range ends on a kline's open time Bitget leaves out the first kline
+                 startTime: pageParams.StartTime?.AddMilliseconds(-1),
                  endTime: pageParams.EndTime,
                  limit: limit,
                  ct: ct
@@ -141,7 +144,8 @@ namespace Bitget.Net.Clients.UnifiedApi
                     () => Pagination.NextPageFromTime(pageParams, result.Data.Min(x => x.OpenTime)),
                     result.Data.Length,
                     result.Data.Select(x => x.OpenTime),
-                    request.StartTime,
+                    // A page with the kline at the start time is the last one
+                    request.StartTime?.AddMilliseconds(1),
                     request.EndTime ?? DateTime.UtcNow,
                     pageParams);
 
@@ -201,7 +205,8 @@ namespace Bitget.Net.Clients.UnifiedApi
                  symbol,
                  interval,
                  type: Enums.Uta.KlineType.Index,
-                 startTime: pageParams.StartTime,
+                 // When the range ends on a kline's open time Bitget leaves out the first kline
+                 startTime: pageParams.StartTime?.AddMilliseconds(-1),
                  endTime: pageParams.EndTime,
                  limit: limit,
                  ct: ct
@@ -213,7 +218,8 @@ namespace Bitget.Net.Clients.UnifiedApi
                     () => Pagination.NextPageFromTime(pageParams, result.Data.Min(x => x.OpenTime)),
                     result.Data.Length,
                     result.Data.Select(x => x.OpenTime),
-                    request.StartTime,
+                    // A page with the kline at the start time is the last one
+                    request.StartTime?.AddMilliseconds(1),
                     request.EndTime ?? DateTime.UtcNow,
                     pageParams);
 
