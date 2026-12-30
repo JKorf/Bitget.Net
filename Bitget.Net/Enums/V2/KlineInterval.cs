@@ -16,6 +16,11 @@ namespace Bitget.Net.Enums.V2
         [Map("1min")]
         OneMinute = 60,
         /// <summary>
+        /// ["<c>3min</c>"] 3 minutes
+        /// </summary>
+        [Map("3min")]
+        ThreeMinutes = 60 * 3,
+        /// <summary>
         /// ["<c>5min</c>"] 5 minutes
         /// </summary>
         [Map("5min")]

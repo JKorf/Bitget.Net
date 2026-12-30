@@ -18,6 +18,7 @@ namespace Bitget.Net.Clients.SpotApiV2
 
         public GetKlinesOptions GetKlinesOptions { get; } = new GetKlinesOptions(_exchangeName, false, true, true, 1000, false,
             SharedKlineInterval.OneMinute,
+            SharedKlineInterval.ThreeMinutes,
             SharedKlineInterval.FiveMinutes,
             SharedKlineInterval.FifteenMinutes,
             SharedKlineInterval.ThirtyMinutes,
