@@ -41,7 +41,7 @@ namespace Bitget.Net.Clients.FuturesApiV2
 
         public async Task<HttpResult<SharedKline[]>> GetKlinesAsync(GetKlinesRequest request, PageRequest? pageRequest, CancellationToken ct)
         {
-            var interval = (Enums.BitgetFuturesKlineInterval)request.Interval;
+            var interval = BitgetUtils.GetFuturesKlineInterval(request.Interval);
 
             var validationError = GetKlinesOptions.ValidateRequest(request, this);
             if (validationError != null)
@@ -57,7 +57,7 @@ namespace Bitget.Net.Clients.FuturesApiV2
                  symbol,
                  interval,
                  startTime: pageParams.StartTime,
-                 endTime: pageParams.EndTime,
+                 endTime: BitgetUtils.GetKlinesEndTime(pageParams.StartTime, pageParams.EndTime, request.Interval),
                  limit: limit,
                  ct: ct
                  ).ConfigureAwait(false);
@@ -71,6 +71,10 @@ namespace Bitget.Net.Clients.FuturesApiV2
                     request.StartTime,
                     request.EndTime ?? DateTime.UtcNow,
                     pageParams);
+
+            // Bitget rejects a page that ends at the start time
+            if (nextPageRequest?.EndTime <= request.StartTime)
+                nextPageRequest = null;
 
             return HttpResult.Ok(result, ExchangeHelpers.ApplyFilter(result.Data, x => x.OpenTime, request.StartTime, request.EndTime, direction)
                    .Select(x =>

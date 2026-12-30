@@ -30,7 +30,7 @@ namespace Bitget.Net.Clients.SpotApiV2
         };
         public async Task<WebSocketResult<UpdateSubscription>> SubscribeToKlineUpdatesAsync(SubscribeKlineRequest request, Action<DataEvent<SharedKline>> handler, CancellationToken ct)
         {
-            var interval = (Enums.BitgetStreamKlineIntervalV2)request.Interval;
+            var interval = BitgetUtils.GetStreamKlineInterval(request.Interval);
 
             var validationError = SubscribeKlineOptions.ValidateRequest(request, this);
             if (validationError != null)
